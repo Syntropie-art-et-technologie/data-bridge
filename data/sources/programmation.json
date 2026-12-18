@@ -1,0 +1,962 @@
+[
+ {
+  "ref": "EV-001",
+  "titre": "Événement Traverse n° 1",
+  "lieu": "Compagnie du Phare Clermont-Ferrand",
+  "date_debut": "2027-07-13",
+  "date_fin": "2027-07-07",
+  "categorie": "Danse"
+ },
+ {
+  "ref": "EV-002",
+  "titre": "Événement Traverse n° 2",
+  "lieu": "Compagnie du Verger Lille",
+  "date_debut": "2027-02-17",
+  "date_fin": "2027-02-01",
+  "categorie": "Arts visuels"
+ },
+ {
+  "ref": "EV-003",
+  "titre": "Événement Traverse n° 3",
+  "lieu": "Musée du Parc Strasbourg",
+  "date_debut": "2027-12-28",
+  "date_fin": "2027-12-08",
+  "categorie": "Cirque"
+ },
+ {
+  "ref": "EV-004",
+  "titre": "Événement Traverse n° 4",
+  "lieu": "Festival des Sources Lyon",
+  "date_debut": "2027-03-01",
+  "date_fin": "2027-03-17",
+  "categorie": "Littérature"
+ },
+ {
+  "ref": "EV-005",
+  "titre": "Événement Traverse n° 5",
+  "lieu": "Festival des Jardins Saint-Denis",
+  "date_debut": "2027-01-24",
+  "date_fin": "2027-01-26",
+  "categorie": "Littérature"
+ },
+ {
+  "ref": "EV-006",
+  "titre": "Événement Traverse n° 6",
+  "lieu": "Festival des Brumes Rennes",
+  "date_debut": "2027-12-13",
+  "date_fin": "2027-12-06",
+  "categorie": "Musique"
+ },
+ {
+  "ref": "EV-007",
+  "titre": "Événement Traverse n° 7",
+  "lieu": "Musée des Ondes Strasbourg",
+  "date_debut": "2027-02-03",
+  "date_fin": "2027-02-17",
+  "categorie": "Danse"
+ },
+ {
+  "ref": "EV-008",
+  "titre": "Événement Traverse n° 8",
+  "lieu": "Festival du Moulin Montreuil",
+  "date_debut": "2027-06-28",
+  "date_fin": "2027-06-04",
+  "categorie": "Jeune public"
+ },
+ {
+  "ref": "EV-009",
+  "titre": "Événement Traverse n° 9",
+  "lieu": "Compagnie du Verger Lille",
+  "date_debut": "2027-03-02",
+  "date_fin": "2027-03-22",
+  "categorie": "Cinéma"
+ },
+ {
+  "ref": "EV-010",
+  "titre": "Événement Traverse n° 10",
+  "lieu": "Galerie du Verger Nantes",
+  "date_debut": "2027-06-17",
+  "date_fin": "2027-06-25",
+  "categorie": "Musique"
+ },
+ {
+  "ref": "EV-011",
+  "titre": "Événement Traverse n° 11",
+  "lieu": "Festival des Brumes Saint-Denis",
+  "date_debut": "2027-11-13",
+  "date_fin": "2027-11-13",
+  "categorie": "Arts visuels"
+ },
+ {
+  "ref": "EV-012",
+  "titre": "Événement Traverse n° 12",
+  "lieu": "Espace des Forges Rennes",
+  "date_debut": "2027-10-01",
+  "date_fin": "2027-10-13",
+  "categorie": "Littérature"
+ },
+ {
+  "ref": "EV-013",
+  "titre": "Événement Traverse n° 13",
+  "lieu": "Compagnie des Ateliers Marseille",
+  "date_debut": "2027-02-04",
+  "date_fin": "2027-02-22",
+  "categorie": "Arts numériques"
+ },
+ {
+  "ref": "EV-014",
+  "titre": "Événement Traverse n° 14",
+  "lieu": "Compagnie des Sources Brest",
+  "date_debut": "2027-08-09",
+  "date_fin": "2027-08-11",
+  "categorie": "Cinéma"
+ },
+ {
+  "ref": "EV-015",
+  "titre": "Événement Traverse n° 15",
+  "lieu": "Musée du Territoire Marseille",
+  "date_debut": "2027-07-08",
+  "date_fin": "2027-07-13",
+  "categorie": "Littérature"
+ },
+ {
+  "ref": "EV-016",
+  "titre": "Événement Traverse n° 16",
+  "lieu": "Musée des Cimes Lyon",
+  "date_debut": "2027-07-21",
+  "date_fin": "2027-07-28",
+  "categorie": "Arts visuels"
+ },
+ {
+  "ref": "EV-017",
+  "titre": "Événement Traverse n° 17",
+  "lieu": "Musée des Ateliers Nantes",
+  "date_debut": "2027-08-16",
+  "date_fin": "2027-08-28",
+  "categorie": "Arts numériques"
+ },
+ {
+  "ref": "EV-018",
+  "titre": "Événement Traverse n° 18",
+  "lieu": "Espace du Rivage Lille",
+  "date_debut": "2027-09-08",
+  "date_fin": "2027-09-14",
+  "categorie": "Arts visuels"
+ },
+ {
+  "ref": "EV-019",
+  "titre": "Événement Traverse n° 19",
+  "lieu": "Galerie des Ateliers Pantin",
+  "date_debut": "2027-09-07",
+  "date_fin": "2027-09-28",
+  "categorie": "Cirque"
+ },
+ {
+  "ref": "EV-020",
+  "titre": "Événement Traverse n° 20",
+  "lieu": "Galerie des Ondes Nantes",
+  "date_debut": "2027-05-24",
+  "date_fin": "2027-05-22",
+  "categorie": "Cirque"
+ },
+ {
+  "ref": "EV-021",
+  "titre": "Événement Traverse n° 21",
+  "lieu": "Collectif des Ateliers Pantin",
+  "date_debut": "2027-01-15",
+  "date_fin": "2027-01-19",
+  "categorie": "Musique"
+ },
+ {
+  "ref": "EV-022",
+  "titre": "Événement Traverse n° 22",
+  "lieu": "Galerie du Phare Clermont-Ferrand",
+  "date_debut": "2027-04-07",
+  "date_fin": "2027-04-15",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-023",
+  "titre": "Événement Traverse n° 23",
+  "lieu": "Espace des Aubes Montreuil",
+  "date_debut": "2027-11-21",
+  "date_fin": "2027-11-05",
+  "categorie": "Littérature"
+ },
+ {
+  "ref": "EV-024",
+  "titre": "Événement Traverse n° 24",
+  "lieu": "Théâtre des Cimes Pantin",
+  "date_debut": "2027-07-19",
+  "date_fin": "2027-07-20",
+  "categorie": "Danse"
+ },
+ {
+  "ref": "EV-025",
+  "titre": "Événement Traverse n° 25",
+  "lieu": "Festival des Ondes Strasbourg",
+  "date_debut": "2027-10-27",
+  "date_fin": "2027-10-28",
+  "categorie": "Musique"
+ },
+ {
+  "ref": "EV-026",
+  "titre": "Événement Traverse n° 26",
+  "lieu": "Théâtre du Levant Clermont-Ferrand",
+  "date_debut": "2027-05-24",
+  "date_fin": "2027-05-20",
+  "categorie": "Jeune public"
+ },
+ {
+  "ref": "EV-027",
+  "titre": "Événement Traverse n° 27",
+  "lieu": "Musée du Levant Lille",
+  "date_debut": "2027-02-14",
+  "date_fin": "2027-02-20",
+  "categorie": "Musique"
+ },
+ {
+  "ref": "EV-028",
+  "titre": "Événement Traverse n° 28",
+  "lieu": "Théâtre des Forges Pantin",
+  "date_debut": "2027-05-03",
+  "date_fin": "2027-05-27",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-029",
+  "titre": "Événement Traverse n° 29",
+  "lieu": "Musée du Canal Grenoble",
+  "date_debut": "2027-01-12",
+  "date_fin": "2027-01-18",
+  "categorie": "Musique"
+ },
+ {
+  "ref": "EV-030",
+  "titre": "Événement Traverse n° 30",
+  "lieu": "Théâtre des Marées Toulouse",
+  "date_debut": "2027-07-14",
+  "date_fin": "2027-07-14",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-031",
+  "titre": "Événement Traverse n° 31",
+  "lieu": "Festival des Brumes Saint-Denis",
+  "date_debut": "2027-04-14",
+  "date_fin": "2027-04-04",
+  "categorie": "Jeune public"
+ },
+ {
+  "ref": "EV-032",
+  "titre": "Événement Traverse n° 32",
+  "lieu": "Association des Aubes Saint-Denis",
+  "date_debut": "2027-02-26",
+  "date_fin": "2027-02-27",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-033",
+  "titre": "Événement Traverse n° 33",
+  "lieu": "Festival des Jardins Marseille",
+  "date_debut": "2027-10-06",
+  "date_fin": "2027-10-12",
+  "categorie": "Danse"
+ },
+ {
+  "ref": "EV-034",
+  "titre": "Événement Traverse n° 34",
+  "lieu": "Centre du Canal Pantin",
+  "date_debut": "2027-09-26",
+  "date_fin": "2027-09-25",
+  "categorie": "Musique"
+ },
+ {
+  "ref": "EV-035",
+  "titre": "Événement Traverse n° 35",
+  "lieu": "Centre du Canal Rennes",
+  "date_debut": "2027-04-26",
+  "date_fin": "2027-04-01",
+  "categorie": "Arts visuels"
+ },
+ {
+  "ref": "EV-036",
+  "titre": "Événement Traverse n° 36",
+  "lieu": "Association des Aubes Bordeaux",
+  "date_debut": "2027-01-24",
+  "date_fin": "2027-01-20",
+  "categorie": "Musique"
+ },
+ {
+  "ref": "EV-037",
+  "titre": "Événement Traverse n° 37",
+  "lieu": "Collectif du Phare Toulouse",
+  "date_debut": "2027-04-27",
+  "date_fin": "2027-04-08",
+  "categorie": "Littérature"
+ },
+ {
+  "ref": "EV-038",
+  "titre": "Événement Traverse n° 38",
+  "lieu": "Festival du Canal Clermont-Ferrand",
+  "date_debut": "2027-05-17",
+  "date_fin": "2027-05-04",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-039",
+  "titre": "Événement Traverse n° 39",
+  "lieu": "Compagnie des Brumes Clermont-Ferrand",
+  "date_debut": "2027-09-21",
+  "date_fin": "2027-09-20",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-040",
+  "titre": "Événement Traverse n° 40",
+  "lieu": "Collectif des Ateliers Pantin",
+  "date_debut": "2027-11-27",
+  "date_fin": "2027-11-18",
+  "categorie": "Jeune public"
+ },
+ {
+  "ref": "EV-041",
+  "titre": "Événement Traverse n° 41",
+  "lieu": "Collectif du Phare Strasbourg",
+  "date_debut": "2027-11-24",
+  "date_fin": "2027-11-06",
+  "categorie": "Danse"
+ },
+ {
+  "ref": "EV-042",
+  "titre": "Événement Traverse n° 42",
+  "lieu": "Centre des Brumes Toulouse",
+  "date_debut": "2027-01-11",
+  "date_fin": "2027-01-26",
+  "categorie": "Jeune public"
+ },
+ {
+  "ref": "EV-043",
+  "titre": "Événement Traverse n° 43",
+  "lieu": "Musée des Cimes Lyon",
+  "date_debut": "2027-10-09",
+  "date_fin": "2027-10-23",
+  "categorie": "Jeune public"
+ },
+ {
+  "ref": "EV-044",
+  "titre": "Événement Traverse n° 44",
+  "lieu": "Espace des Aubes Montreuil",
+  "date_debut": "2027-01-04",
+  "date_fin": "2027-01-20",
+  "categorie": "Danse"
+ },
+ {
+  "ref": "EV-045",
+  "titre": "Événement Traverse n° 45",
+  "lieu": "Maison du Canal Saint-Denis",
+  "date_debut": "2027-09-23",
+  "date_fin": "2027-09-23",
+  "categorie": "Danse"
+ },
+ {
+  "ref": "EV-046",
+  "titre": "Événement Traverse n° 46",
+  "lieu": "Maison des Sources Arles",
+  "date_debut": "2027-05-26",
+  "date_fin": "2027-05-16",
+  "categorie": "Jeune public"
+ },
+ {
+  "ref": "EV-047",
+  "titre": "Événement Traverse n° 47",
+  "lieu": "Galerie des Sources Nantes",
+  "date_debut": "2027-09-08",
+  "date_fin": "2027-09-04",
+  "categorie": "Littérature"
+ },
+ {
+  "ref": "EV-048",
+  "titre": "Événement Traverse n° 48",
+  "lieu": "Association des Sources Rennes",
+  "date_debut": "2027-02-19",
+  "date_fin": "2027-02-24",
+  "categorie": "Cirque"
+ },
+ {
+  "ref": "EV-049",
+  "titre": "Événement Traverse n° 49",
+  "lieu": "Association des Forges Lille",
+  "date_debut": "2027-01-14",
+  "date_fin": "2027-01-14",
+  "categorie": "Arts visuels"
+ },
+ {
+  "ref": "EV-050",
+  "titre": "Événement Traverse n° 50",
+  "lieu": "Collectif des Forges Grenoble",
+  "date_debut": "2027-03-24",
+  "date_fin": "2027-03-07",
+  "categorie": "Arts numériques"
+ },
+ {
+  "ref": "EV-051",
+  "titre": "Événement Traverse n° 51",
+  "lieu": "Centre du Phare Grenoble",
+  "date_debut": "2027-01-03",
+  "date_fin": "2027-01-01",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-052",
+  "titre": "Événement Traverse n° 52",
+  "lieu": "Maison du Territoire Strasbourg",
+  "date_debut": "2027-05-14",
+  "date_fin": "2027-05-17",
+  "categorie": "Cinéma"
+ },
+ {
+  "ref": "EV-053",
+  "titre": "Événement Traverse n° 53",
+  "lieu": "Collectif des Forges Grenoble",
+  "date_debut": "2027-05-25",
+  "date_fin": "2027-05-09",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-054",
+  "titre": "Événement Traverse n° 54",
+  "lieu": "Musée du Rivage Rennes",
+  "date_debut": "2027-02-27",
+  "date_fin": "2027-02-04",
+  "categorie": "Cirque"
+ },
+ {
+  "ref": "EV-055",
+  "titre": "Événement Traverse n° 55",
+  "lieu": "Centre du Phare Montreuil",
+  "date_debut": "2027-12-23",
+  "date_fin": "2027-12-05",
+  "categorie": "Arts visuels"
+ },
+ {
+  "ref": "EV-056",
+  "titre": "Événement Traverse n° 56",
+  "lieu": "Espace du Rivage Lille",
+  "date_debut": "2027-07-16",
+  "date_fin": "2027-07-17",
+  "categorie": "Littérature"
+ },
+ {
+  "ref": "EV-057",
+  "titre": "Événement Traverse n° 57",
+  "lieu": "Compagnie du Verger Brest",
+  "date_debut": "2027-08-19",
+  "date_fin": "2027-08-23",
+  "categorie": "Jeune public"
+ },
+ {
+  "ref": "EV-058",
+  "titre": "Événement Traverse n° 58",
+  "lieu": "Galerie du Moulin Strasbourg",
+  "date_debut": "2027-10-08",
+  "date_fin": "2027-10-12",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-059",
+  "titre": "Événement Traverse n° 59",
+  "lieu": "Centre des Cimes Pantin",
+  "date_debut": "2027-03-16",
+  "date_fin": "2027-03-07",
+  "categorie": "Arts numériques"
+ },
+ {
+  "ref": "EV-060",
+  "titre": "Événement Traverse n° 60",
+  "lieu": "Galerie des Ateliers Pantin",
+  "date_debut": "2027-07-28",
+  "date_fin": "2027-07-09",
+  "categorie": "Jeune public"
+ },
+ {
+  "ref": "EV-061",
+  "titre": "Événement Traverse n° 61",
+  "lieu": "Espace des Aubes Montreuil",
+  "date_debut": "2027-03-18",
+  "date_fin": "2027-03-15",
+  "categorie": "Cinéma"
+ },
+ {
+  "ref": "EV-062",
+  "titre": "Événement Traverse n° 62",
+  "lieu": "Galerie du Phare Brest",
+  "date_debut": "2027-03-05",
+  "date_fin": "2027-03-09",
+  "categorie": "Cinéma"
+ },
+ {
+  "ref": "EV-063",
+  "titre": "Événement Traverse n° 63",
+  "lieu": "Festival des Brumes Saint-Denis",
+  "date_debut": "2027-06-23",
+  "date_fin": "2027-06-02",
+  "categorie": "Arts numériques"
+ },
+ {
+  "ref": "EV-064",
+  "titre": "Événement Traverse n° 64",
+  "lieu": "Espace du Rivage Lille",
+  "date_debut": "2027-09-27",
+  "date_fin": "2027-09-28",
+  "categorie": "Musique"
+ },
+ {
+  "ref": "EV-065",
+  "titre": "Événement Traverse n° 65",
+  "lieu": "Espace du Canal Arles",
+  "date_debut": "2027-12-15",
+  "date_fin": "2027-12-07",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-066",
+  "titre": "Événement Traverse n° 66",
+  "lieu": "Festival du Canal Nantes",
+  "date_debut": "2027-05-19",
+  "date_fin": "2027-05-13",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-067",
+  "titre": "Événement Traverse n° 67",
+  "lieu": "Association des Forges Lille",
+  "date_debut": "2027-02-09",
+  "date_fin": "2027-02-10",
+  "categorie": "Jeune public"
+ },
+ {
+  "ref": "EV-068",
+  "titre": "Événement Traverse n° 68",
+  "lieu": "Association des Cimes Toulouse",
+  "date_debut": "2027-03-12",
+  "date_fin": "2027-03-18",
+  "categorie": "Arts numériques"
+ },
+ {
+  "ref": "EV-069",
+  "titre": "Événement Traverse n° 69",
+  "lieu": "Musée du Phare Saint-Denis",
+  "date_debut": "2027-08-24",
+  "date_fin": "2027-08-16",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-070",
+  "titre": "Événement Traverse n° 70",
+  "lieu": "Compagnie des Sources Marseille",
+  "date_debut": "2027-09-11",
+  "date_fin": "2027-09-22",
+  "categorie": "Arts visuels"
+ },
+ {
+  "ref": "EV-071",
+  "titre": "Événement Traverse n° 71",
+  "lieu": "Théâtre du Levant Strasbourg",
+  "date_debut": "2027-09-28",
+  "date_fin": "2027-09-28",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-072",
+  "titre": "Événement Traverse n° 72",
+  "lieu": "Maison des Forges Lyon",
+  "date_debut": "2027-04-09",
+  "date_fin": "2027-04-23",
+  "categorie": "Jeune public"
+ },
+ {
+  "ref": "EV-073",
+  "titre": "Événement Traverse n° 73",
+  "lieu": "Festival du Canal Nantes",
+  "date_debut": "2027-10-06",
+  "date_fin": "2027-10-12",
+  "categorie": "Arts numériques"
+ },
+ {
+  "ref": "EV-074",
+  "titre": "Événement Traverse n° 74",
+  "lieu": "Espace du Territoire Arles",
+  "date_debut": "2027-02-10",
+  "date_fin": "2027-02-26",
+  "categorie": "Cirque"
+ },
+ {
+  "ref": "EV-075",
+  "titre": "Événement Traverse n° 75",
+  "lieu": "Compagnie du Verger Brest",
+  "date_debut": "2027-02-26",
+  "date_fin": "2027-02-03",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-076",
+  "titre": "Événement Traverse n° 76",
+  "lieu": "Espace du Levant Nantes",
+  "date_debut": "2027-10-14",
+  "date_fin": "2027-10-06",
+  "categorie": "Arts numériques"
+ },
+ {
+  "ref": "EV-077",
+  "titre": "Événement Traverse n° 77",
+  "lieu": "Maison des Ateliers Toulouse",
+  "date_debut": "2027-07-04",
+  "date_fin": "2027-07-09",
+  "categorie": "Cirque"
+ },
+ {
+  "ref": "EV-078",
+  "titre": "Événement Traverse n° 78",
+  "lieu": "Galerie du Canal Toulouse",
+  "date_debut": "2027-07-23",
+  "date_fin": "2027-07-09",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-079",
+  "titre": "Événement Traverse n° 79",
+  "lieu": "Centre du Levant Montreuil",
+  "date_debut": "2027-11-26",
+  "date_fin": "2027-11-10",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-080",
+  "titre": "Événement Traverse n° 80",
+  "lieu": "Espace des Ondes Saint-Denis",
+  "date_debut": "2027-07-16",
+  "date_fin": "2027-07-22",
+  "categorie": "Cirque"
+ },
+ {
+  "ref": "EV-081",
+  "titre": "Événement Traverse n° 81",
+  "lieu": "Maison du Verger Pantin",
+  "date_debut": "2027-05-26",
+  "date_fin": "2027-05-23",
+  "categorie": "Jeune public"
+ },
+ {
+  "ref": "EV-082",
+  "titre": "Événement Traverse n° 82",
+  "lieu": "Collectif des Marées Saint-Denis",
+  "date_debut": "2027-01-25",
+  "date_fin": "2027-01-16",
+  "categorie": "Danse"
+ },
+ {
+  "ref": "EV-083",
+  "titre": "Événement Traverse n° 83",
+  "lieu": "Centre du Sillon Clermont-Ferrand",
+  "date_debut": "2027-04-11",
+  "date_fin": "2027-04-17",
+  "categorie": "Littérature"
+ },
+ {
+  "ref": "EV-084",
+  "titre": "Événement Traverse n° 84",
+  "lieu": "Maison des Ateliers Toulouse",
+  "date_debut": "2027-05-16",
+  "date_fin": "2027-05-27",
+  "categorie": "Arts visuels"
+ },
+ {
+  "ref": "EV-085",
+  "titre": "Événement Traverse n° 85",
+  "lieu": "Centre du Phare Grenoble",
+  "date_debut": "2027-06-14",
+  "date_fin": "2027-06-19",
+  "categorie": "Cinéma"
+ },
+ {
+  "ref": "EV-086",
+  "titre": "Événement Traverse n° 86",
+  "lieu": "Maison des Forges Lyon",
+  "date_debut": "2027-02-22",
+  "date_fin": "2027-02-19",
+  "categorie": "Musique"
+ },
+ {
+  "ref": "EV-087",
+  "titre": "Événement Traverse n° 87",
+  "lieu": "Espace des Aubes Clermont-Ferrand",
+  "date_debut": "2027-01-06",
+  "date_fin": "2027-01-25",
+  "categorie": "Musique"
+ },
+ {
+  "ref": "EV-088",
+  "titre": "Événement Traverse n° 88",
+  "lieu": "Théâtre du Canal Lyon",
+  "date_debut": "2027-11-09",
+  "date_fin": "2027-11-28",
+  "categorie": "Danse"
+ },
+ {
+  "ref": "EV-089",
+  "titre": "Événement Traverse n° 89",
+  "lieu": "Espace des Jardins Strasbourg",
+  "date_debut": "2027-11-19",
+  "date_fin": "2027-11-23",
+  "categorie": "Jeune public"
+ },
+ {
+  "ref": "EV-090",
+  "titre": "Événement Traverse n° 90",
+  "lieu": "Musée du Verger Montreuil",
+  "date_debut": "2027-01-18",
+  "date_fin": "2027-01-17",
+  "categorie": "Danse"
+ },
+ {
+  "ref": "EV-091",
+  "titre": "Événement Traverse n° 91",
+  "lieu": "Compagnie du Moulin Rennes",
+  "date_debut": "2027-07-19",
+  "date_fin": "2027-07-16",
+  "categorie": "Musique"
+ },
+ {
+  "ref": "EV-092",
+  "titre": "Événement Traverse n° 92",
+  "lieu": "Musée des Résonances Lyon",
+  "date_debut": "2027-08-13",
+  "date_fin": "2027-08-12",
+  "categorie": "Cinéma"
+ },
+ {
+  "ref": "EV-093",
+  "titre": "Événement Traverse n° 93",
+  "lieu": "Centre du Sillon Clermont-Ferrand",
+  "date_debut": "2027-02-18",
+  "date_fin": "2027-02-21",
+  "categorie": "Cinéma"
+ },
+ {
+  "ref": "EV-094",
+  "titre": "Événement Traverse n° 94",
+  "lieu": "Centre du Pont Grenoble",
+  "date_debut": "2027-10-02",
+  "date_fin": "2027-10-25",
+  "categorie": "Littérature"
+ },
+ {
+  "ref": "EV-095",
+  "titre": "Événement Traverse n° 95",
+  "lieu": "Collectif du Levant Rennes",
+  "date_debut": "2027-01-02",
+  "date_fin": "2027-01-18",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-096",
+  "titre": "Événement Traverse n° 96",
+  "lieu": "Maison des Ateliers Toulouse",
+  "date_debut": "2027-09-05",
+  "date_fin": "2027-09-21",
+  "categorie": "Cirque"
+ },
+ {
+  "ref": "EV-097",
+  "titre": "Événement Traverse n° 97",
+  "lieu": "Centre du Verger Brest",
+  "date_debut": "2027-11-22",
+  "date_fin": "2027-11-22",
+  "categorie": "Arts visuels"
+ },
+ {
+  "ref": "EV-098",
+  "titre": "Événement Traverse n° 98",
+  "lieu": "Musée des Ondes Strasbourg",
+  "date_debut": "2027-12-07",
+  "date_fin": "2027-12-19",
+  "categorie": "Arts visuels"
+ },
+ {
+  "ref": "EV-099",
+  "titre": "Événement Traverse n° 99",
+  "lieu": "Festival du Sillon Bordeaux",
+  "date_debut": "2027-01-26",
+  "date_fin": "2027-01-25",
+  "categorie": "Arts numériques"
+ },
+ {
+  "ref": "EV-100",
+  "titre": "Événement Traverse n° 100",
+  "lieu": "Théâtre du Territoire Grenoble",
+  "date_debut": "2027-07-15",
+  "date_fin": "2027-07-26",
+  "categorie": "Cirque"
+ },
+ {
+  "ref": "EV-101",
+  "titre": "Événement Traverse n° 101",
+  "lieu": "Espace du Territoire Arles",
+  "date_debut": "2027-04-17",
+  "date_fin": "2027-04-18",
+  "categorie": "Arts visuels"
+ },
+ {
+  "ref": "EV-102",
+  "titre": "Événement Traverse n° 102",
+  "lieu": "Centre du Verger Brest",
+  "date_debut": "2027-10-26",
+  "date_fin": "2027-10-20",
+  "categorie": "Littérature"
+ },
+ {
+  "ref": "EV-103",
+  "titre": "Événement Traverse n° 103",
+  "lieu": "Collectif du Pont Marseille",
+  "date_debut": "2027-02-04",
+  "date_fin": "2027-02-04",
+  "categorie": "Musique"
+ },
+ {
+  "ref": "EV-104",
+  "titre": "Événement Traverse n° 104",
+  "lieu": "Galerie des Sources Bordeaux",
+  "date_debut": "2027-01-25",
+  "date_fin": "2027-01-13",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-105",
+  "titre": "Événement Traverse n° 105",
+  "lieu": "Galerie du Phare Clermont-Ferrand",
+  "date_debut": "2027-01-28",
+  "date_fin": "2027-01-26",
+  "categorie": "Cinéma"
+ },
+ {
+  "ref": "EV-106",
+  "titre": "Événement Traverse n° 106",
+  "lieu": "Théâtre du Canal Marseille",
+  "date_debut": "2027-11-26",
+  "date_fin": "2027-11-18",
+  "categorie": "Arts numériques"
+ },
+ {
+  "ref": "EV-107",
+  "titre": "Événement Traverse n° 107",
+  "lieu": "Théâtre des Cimes Lille",
+  "date_debut": "2027-08-22",
+  "date_fin": "2027-08-06",
+  "categorie": "Cirque"
+ },
+ {
+  "ref": "EV-108",
+  "titre": "Événement Traverse n° 108",
+  "lieu": "Théâtre des Ateliers Saint-Denis",
+  "date_debut": "2027-07-15",
+  "date_fin": "2027-07-10",
+  "categorie": "Arts visuels"
+ },
+ {
+  "ref": "EV-109",
+  "titre": "Événement Traverse n° 109",
+  "lieu": "Association du Canal Marseille",
+  "date_debut": "2027-07-18",
+  "date_fin": "2027-07-22",
+  "categorie": "Cinéma"
+ },
+ {
+  "ref": "EV-110",
+  "titre": "Événement Traverse n° 110",
+  "lieu": "Festival des Ondes Bordeaux",
+  "date_debut": "2027-04-07",
+  "date_fin": "2027-04-03",
+  "categorie": "Théâtre"
+ },
+ {
+  "ref": "EV-111",
+  "titre": "Événement Traverse n° 111",
+  "lieu": "Festival du Canal Clermont-Ferrand",
+  "date_debut": "2027-04-07",
+  "date_fin": "2027-04-20",
+  "categorie": "Arts visuels"
+ },
+ {
+  "ref": "EV-112",
+  "titre": "Événement Traverse n° 112",
+  "lieu": "Musée du Sillon Strasbourg",
+  "date_debut": "2027-01-10",
+  "date_fin": "2027-01-17",
+  "categorie": "Arts numériques"
+ },
+ {
+  "ref": "EV-113",
+  "titre": "Événement Traverse n° 113",
+  "lieu": "Espace des Jardins Strasbourg",
+  "date_debut": "2027-04-06",
+  "date_fin": "2027-04-28",
+  "categorie": "Littérature"
+ },
+ {
+  "ref": "EV-114",
+  "titre": "Événement Traverse n° 114",
+  "lieu": "Théâtre des Sources Lille",
+  "date_debut": "2027-10-20",
+  "date_fin": "2027-10-18",
+  "categorie": "Arts visuels"
+ },
+ {
+  "ref": "EV-115",
+  "titre": "Événement Traverse n° 115",
+  "lieu": "Compagnie des Sources Marseille",
+  "date_debut": "2027-10-01",
+  "date_fin": "2027-10-03",
+  "categorie": "Littérature"
+ },
+ {
+  "ref": "EV-116",
+  "titre": "Événement Traverse n° 116",
+  "lieu": "Musée des Cimes Grenoble",
+  "date_debut": "2027-01-23",
+  "date_fin": "2027-01-02",
+  "categorie": "Arts numériques"
+ },
+ {
+  "ref": "EV-117",
+  "titre": "Événement Traverse n° 117",
+  "lieu": "Musée des Ondes Strasbourg",
+  "date_debut": "2027-10-21",
+  "date_fin": "2027-10-05",
+  "categorie": "Jeune public"
+ },
+ {
+  "ref": "EV-118",
+  "titre": "Événement Traverse n° 118",
+  "lieu": "Espace du Canal Rennes",
+  "date_debut": "2027-03-23",
+  "date_fin": "2027-03-14",
+  "categorie": "Arts numériques"
+ },
+ {
+  "ref": "EV-119",
+  "titre": "Événement Traverse n° 119",
+  "lieu": "Centre du Sillon Clermont-Ferrand",
+  "date_debut": "2027-02-13",
+  "date_fin": "2027-02-16",
+  "categorie": "Arts numériques"
+ },
+ {
+  "ref": "EV-120",
+  "titre": "Événement Traverse n° 120",
+  "lieu": "Festival du Rivage Nantes",
+  "date_debut": "2027-04-26",
+  "date_fin": "2027-04-16",
+  "categorie": "Cirque"
+ }
+]

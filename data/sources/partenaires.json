@@ -1,0 +1,1502 @@
+[
+ {
+  "code": "ORG-001",
+  "nom": "Musée des Ateliers Nantes",
+  "ville": "Lyon",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-002",
+  "nom": "Association du Canal Marseille",
+  "ville": "Lille",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-003",
+  "nom": "Collectif du Canal Rennes",
+  "ville": "Rennes",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-004",
+  "nom": "Galerie du Verger Nantes",
+  "ville": "Rennes",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-005",
+  "nom": "Association des Jardins Bordeaux",
+  "ville": "Lille",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-006",
+  "nom": "Galerie du Moulin Marseille",
+  "ville": "Toulouse",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-007",
+  "nom": "Centre des Ateliers Grenoble",
+  "ville": "Clermont-Ferrand",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-008",
+  "nom": "Collectif du Parc Arles",
+  "ville": "Brest",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-009",
+  "nom": "Théâtre des Marées Toulouse",
+  "ville": "Rennes",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-010",
+  "nom": "Compagnie du Rivage Marseille",
+  "ville": "Montreuil",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-011",
+  "nom": "Centre des Résonances Montreuil",
+  "ville": "Nantes",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-012",
+  "nom": "Collectif du Pont Saint-Denis",
+  "ville": "Arles",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-013",
+  "nom": "Musée du Phare Bordeaux",
+  "ville": "Bordeaux",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-014",
+  "nom": "Musée du Verger Montreuil",
+  "ville": "Pantin",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-015",
+  "nom": "Espace des Brumes Montreuil",
+  "ville": "Pantin",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-016",
+  "nom": "Collectif des Forges Grenoble",
+  "ville": "Toulouse",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-017",
+  "nom": "Centre des Brumes Lyon",
+  "ville": "Pantin",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-018",
+  "nom": "Galerie des Jardins Rennes",
+  "ville": "Strasbourg",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-019",
+  "nom": "Maison des Ateliers Bordeaux",
+  "ville": "Brest",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-020",
+  "nom": "Maison du Canal Clermont-Ferrand",
+  "ville": "Toulouse",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-021",
+  "nom": "Festival du Territoire Lyon",
+  "ville": "Toulouse",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-022",
+  "nom": "Collectif du Pont Lille",
+  "ville": "Bordeaux",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-023",
+  "nom": "Festival du Parc Arles",
+  "ville": "Nantes",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-024",
+  "nom": "Maison du Rivage Lille",
+  "ville": "Pantin",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-025",
+  "nom": "Maison des Forges Rennes",
+  "ville": "Saint-Denis",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-026",
+  "nom": "Compagnie du Sillon Bordeaux",
+  "ville": "Clermont-Ferrand",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-027",
+  "nom": "Espace des Brumes Saint-Denis",
+  "ville": "Bordeaux",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-028",
+  "nom": "Centre du Verger Brest",
+  "ville": "Lille",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-029",
+  "nom": "Association des Sources Rennes",
+  "ville": "Bordeaux",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-030",
+  "nom": "Galerie des Sources Bordeaux",
+  "ville": "Montreuil",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-031",
+  "nom": "Compagnie du Verger Brest",
+  "ville": "Rennes",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-032",
+  "nom": "Musée du Parc Bordeaux",
+  "ville": "Rennes",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-033",
+  "nom": "Musée des Brumes Toulouse",
+  "ville": "Lyon",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-034",
+  "nom": "Théâtre des Cimes Pantin",
+  "ville": "Montreuil",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-035",
+  "nom": "Compagnie des Sources Brest",
+  "ville": "Rennes",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-036",
+  "nom": "Musée des Ondes Strasbourg",
+  "ville": "Marseille",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-037",
+  "nom": "Musée des Aubes Clermont-Ferrand",
+  "ville": "Marseille",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-038",
+  "nom": "Festival des Forges Nantes",
+  "ville": "Montreuil",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-039",
+  "nom": "Galerie du Rivage Marseille",
+  "ville": "Saint-Denis",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-040",
+  "nom": "Théâtre du Canal Lyon",
+  "ville": "Montreuil",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-041",
+  "nom": "Espace des Marées Bordeaux",
+  "ville": "Lille",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-042",
+  "nom": "Musée des Aubes Toulouse",
+  "ville": "Bordeaux",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-043",
+  "nom": "Musée des Marées Bordeaux",
+  "ville": "Nantes",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-044",
+  "nom": "Maison des Sources Lille",
+  "ville": "Arles",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-045",
+  "nom": "Maison des Ondes Marseille",
+  "ville": "Bordeaux",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-046",
+  "nom": "Maison des Forges Lille",
+  "ville": "Toulouse",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-047",
+  "nom": "Festival des Ondes Bordeaux",
+  "ville": "Saint-Denis",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-048",
+  "nom": "Espace des Ondes Bordeaux",
+  "ville": "Bordeaux",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-049",
+  "nom": "Théâtre du Canal Marseille",
+  "ville": "Saint-Denis",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-050",
+  "nom": "Maison du Levant Saint-Denis",
+  "ville": "Bordeaux",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-051",
+  "nom": "Centre des Sources Montreuil",
+  "ville": "Bordeaux",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-052",
+  "nom": "Musée des Résonances Lyon",
+  "ville": "Marseille",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-053",
+  "nom": "Collectif des Résonances Rennes",
+  "ville": "Marseille",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-054",
+  "nom": "Compagnie des Forges Lille",
+  "ville": "Lille",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-055",
+  "nom": "Théâtre du Levant Clermont-Ferrand",
+  "ville": "Brest",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-056",
+  "nom": "Espace des Jardins Brest",
+  "ville": "Pantin",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-057",
+  "nom": "Espace des Forges Rennes",
+  "ville": "Toulouse",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-058",
+  "nom": "Maison du Sillon Saint-Denis",
+  "ville": "Montreuil",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-059",
+  "nom": "Galerie du Canal Brest",
+  "ville": "Rennes",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-060",
+  "nom": "Galerie du Levant Nantes",
+  "ville": "Grenoble",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-061",
+  "nom": "Maison des Ateliers Toulouse",
+  "ville": "Lyon",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-062",
+  "nom": "Centre du Rivage Arles",
+  "ville": "Strasbourg",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-063",
+  "nom": "Collectif des Ateliers Pantin",
+  "ville": "Marseille",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-064",
+  "nom": "Maison des Ateliers Rennes",
+  "ville": "Pantin",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-065",
+  "nom": "Galerie des Sources Nantes",
+  "ville": "Pantin",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-066",
+  "nom": "Théâtre des Ondes Clermont-Ferrand",
+  "ville": "Nantes",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-067",
+  "nom": "Maison des Ondes Pantin",
+  "ville": "Strasbourg",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-068",
+  "nom": "Maison du Phare Pantin",
+  "ville": "Lyon",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-069",
+  "nom": "Espace du Canal Rennes",
+  "ville": "Montreuil",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-070",
+  "nom": "Association du Verger Rennes",
+  "ville": "Clermont-Ferrand",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-071",
+  "nom": "Musée du Sillon Strasbourg",
+  "ville": "Strasbourg",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-072",
+  "nom": "Galerie des Cimes Clermont-Ferrand",
+  "ville": "Clermont-Ferrand",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-073",
+  "nom": "Compagnie du Levant Clermont-Ferrand",
+  "ville": "Lille",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-074",
+  "nom": "Galerie des Sources Montreuil",
+  "ville": "Clermont-Ferrand",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-075",
+  "nom": "Espace du Rivage Lille",
+  "ville": "Arles",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-076",
+  "nom": "Musée du Parc Strasbourg",
+  "ville": "Strasbourg",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-077",
+  "nom": "Centre des Jardins Bordeaux",
+  "ville": "Toulouse",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-078",
+  "nom": "Maison des Sources Arles",
+  "ville": "Nantes",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-079",
+  "nom": "Collectif des Brumes Marseille",
+  "ville": "Strasbourg",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-080",
+  "nom": "Maison du Canal Brest",
+  "ville": "Grenoble",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-081",
+  "nom": "Galerie des Forges Clermont-Ferrand",
+  "ville": "Toulouse",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-082",
+  "nom": "Espace du Pont Clermont-Ferrand",
+  "ville": "Marseille",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-083",
+  "nom": "Théâtre des Ateliers Saint-Denis",
+  "ville": "Strasbourg",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-084",
+  "nom": "Espace des Aubes Montreuil",
+  "ville": "Brest",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-085",
+  "nom": "Association des Cimes Toulouse",
+  "ville": "Arles",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-086",
+  "nom": "Galerie des Marées Lyon",
+  "ville": "Strasbourg",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-087",
+  "nom": "Centre du Canal Pantin",
+  "ville": "Arles",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-088",
+  "nom": "Festival du Moulin Montreuil",
+  "ville": "Lyon",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-089",
+  "nom": "Collectif du Phare Toulouse",
+  "ville": "Saint-Denis",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-090",
+  "nom": "Association du Parc Strasbourg",
+  "ville": "Saint-Denis",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-091",
+  "nom": "Maison des Sources Montreuil",
+  "ville": "Bordeaux",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-092",
+  "nom": "Espace des Brumes Clermont-Ferrand",
+  "ville": "Marseille",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-093",
+  "nom": "Espace du Parc Rennes",
+  "ville": "Strasbourg",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-094",
+  "nom": "Galerie des Forges Arles",
+  "ville": "Arles",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-095",
+  "nom": "Centre du Moulin Toulouse",
+  "ville": "Rennes",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-096",
+  "nom": "Festival du Sillon Bordeaux",
+  "ville": "Lyon",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-097",
+  "nom": "Compagnie des Brumes Clermont-Ferrand",
+  "ville": "Marseille",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-098",
+  "nom": "Galerie du Sillon Marseille",
+  "ville": "Strasbourg",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-099",
+  "nom": "Galerie du Rivage Montreuil",
+  "ville": "Lille",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-100",
+  "nom": "Galerie des Jardins Marseille",
+  "ville": "Strasbourg",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-101",
+  "nom": "Théâtre du Phare Saint-Denis",
+  "ville": "Pantin",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-102",
+  "nom": "Centre des Cimes Pantin",
+  "ville": "Lille",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-103",
+  "nom": "Compagnie du Verger Lille",
+  "ville": "Lille",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-104",
+  "nom": "Festival des Brumes Rennes",
+  "ville": "Montreuil",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-105",
+  "nom": "Musée du Levant Lille",
+  "ville": "Saint-Denis",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-106",
+  "nom": "Galerie du Parc Lyon",
+  "ville": "Toulouse",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-107",
+  "nom": "Théâtre du Pont Lille",
+  "ville": "Arles",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-108",
+  "nom": "Association du Verger Bordeaux",
+  "ville": "Grenoble",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-109",
+  "nom": "Maison des Cimes Lyon",
+  "ville": "Clermont-Ferrand",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-110",
+  "nom": "Musée du Sillon Clermont-Ferrand",
+  "ville": "Toulouse",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-111",
+  "nom": "Festival des Ateliers Montreuil",
+  "ville": "Rennes",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-112",
+  "nom": "Compagnie des Sources Marseille",
+  "ville": "Saint-Denis",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-113",
+  "nom": "Musée des Cimes Grenoble",
+  "ville": "Saint-Denis",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-114",
+  "nom": "Musée du Rivage Lille",
+  "ville": "Strasbourg",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-115",
+  "nom": "Association du Moulin Pantin",
+  "ville": "Lyon",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-116",
+  "nom": "Théâtre des Ondes Nantes",
+  "ville": "Nantes",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-117",
+  "nom": "Centre du Rivage Saint-Denis",
+  "ville": "Montreuil",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-118",
+  "nom": "Espace des Ondes Lyon",
+  "ville": "Marseille",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-119",
+  "nom": "Musée du Canal Grenoble",
+  "ville": "Nantes",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-120",
+  "nom": "Galerie du Phare Clermont-Ferrand",
+  "ville": "Clermont-Ferrand",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-121",
+  "nom": "Galerie du Moulin Brest",
+  "ville": "Grenoble",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-122",
+  "nom": "Galerie des Ateliers Pantin",
+  "ville": "Rennes",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-123",
+  "nom": "Théâtre du Verger Bordeaux",
+  "ville": "Brest",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-124",
+  "nom": "Festival du Moulin Pantin",
+  "ville": "Marseille",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-125",
+  "nom": "Festival des Jardins Saint-Denis",
+  "ville": "Arles",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-126",
+  "nom": "Centre du Canal Rennes",
+  "ville": "Pantin",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-127",
+  "nom": "Maison du Levant Bordeaux",
+  "ville": "Saint-Denis",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-128",
+  "nom": "Centre du Phare Grenoble",
+  "ville": "Strasbourg",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-129",
+  "nom": "Festival des Ondes Strasbourg",
+  "ville": "Arles",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-130",
+  "nom": "Théâtre du Phare Marseille",
+  "ville": "Arles",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-131",
+  "nom": "Collectif des Marées Saint-Denis",
+  "ville": "Marseille",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-132",
+  "nom": "Espace du Pont Pantin",
+  "ville": "Rennes",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-133",
+  "nom": "Espace des Jardins Pantin",
+  "ville": "Lyon",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-134",
+  "nom": "Collectif du Phare Strasbourg",
+  "ville": "Bordeaux",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-135",
+  "nom": "Espace du Levant Nantes",
+  "ville": "Strasbourg",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-136",
+  "nom": "Théâtre des Forges Pantin",
+  "ville": "Strasbourg",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-137",
+  "nom": "Centre des Cimes Saint-Denis",
+  "ville": "Arles",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-138",
+  "nom": "Collectif du Rivage Pantin",
+  "ville": "Lyon",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-139",
+  "nom": "Galerie du Moulin Strasbourg",
+  "ville": "Clermont-Ferrand",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-140",
+  "nom": "Musée des Résonances Toulouse",
+  "ville": "Saint-Denis",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-141",
+  "nom": "Musée du Phare Saint-Denis",
+  "ville": "Arles",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-142",
+  "nom": "Collectif du Moulin Strasbourg",
+  "ville": "Brest",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-143",
+  "nom": "Collectif des Forges Rennes",
+  "ville": "Grenoble",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-144",
+  "nom": "Centre du Sillon Clermont-Ferrand",
+  "ville": "Montreuil",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-145",
+  "nom": "Compagnie des Aubes Nantes",
+  "ville": "Bordeaux",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-146",
+  "nom": "Galerie du Canal Toulouse",
+  "ville": "Marseille",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-147",
+  "nom": "Collectif du Canal Saint-Denis",
+  "ville": "Bordeaux",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-148",
+  "nom": "Espace des Cimes Rennes",
+  "ville": "Clermont-Ferrand",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-149",
+  "nom": "Musée du Territoire Marseille",
+  "ville": "Montreuil",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-150",
+  "nom": "Association des Aubes Bordeaux",
+  "ville": "Brest",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-151",
+  "nom": "Centre des Sources Lyon",
+  "ville": "Strasbourg",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-152",
+  "nom": "Festival du Canal Nantes",
+  "ville": "Montreuil",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-153",
+  "nom": "Théâtre des Cimes Grenoble",
+  "ville": "Saint-Denis",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-154",
+  "nom": "Association des Résonances Arles",
+  "ville": "Arles",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-155",
+  "nom": "Maison du Sillon Strasbourg",
+  "ville": "Marseille",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-156",
+  "nom": "Centre des Ateliers Rennes",
+  "ville": "Lille",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-157",
+  "nom": "Collectif du Pont Marseille",
+  "ville": "Lyon",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-158",
+  "nom": "Musée du Rivage Rennes",
+  "ville": "Strasbourg",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-159",
+  "nom": "Théâtre des Jardins Saint-Denis",
+  "ville": "Rennes",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-160",
+  "nom": "Espace des Résonances Strasbourg",
+  "ville": "Strasbourg",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-161",
+  "nom": "Compagnie des Ateliers Marseille",
+  "ville": "Montreuil",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-162",
+  "nom": "Espace des Brumes Brest",
+  "ville": "Saint-Denis",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-163",
+  "nom": "Festival des Brumes Saint-Denis",
+  "ville": "Grenoble",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-164",
+  "nom": "Compagnie du Canal Toulouse",
+  "ville": "Grenoble",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-165",
+  "nom": "Festival des Brumes Grenoble",
+  "ville": "Lyon",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-166",
+  "nom": "Musée des Forges Bordeaux",
+  "ville": "Rennes",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-167",
+  "nom": "Festival des Ondes Lyon",
+  "ville": "Strasbourg",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-168",
+  "nom": "Espace du Moulin Marseille",
+  "ville": "Bordeaux",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-169",
+  "nom": "Compagnie du Levant Brest",
+  "ville": "Strasbourg",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-170",
+  "nom": "Galerie du Sillon Saint-Denis",
+  "ville": "Grenoble",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-171",
+  "nom": "Compagnie des Brumes Saint-Denis",
+  "ville": "Marseille",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-172",
+  "nom": "Association du Phare Saint-Denis",
+  "ville": "Bordeaux",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-173",
+  "nom": "Centre des Résonances Toulouse",
+  "ville": "Arles",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-174",
+  "nom": "Galerie des Ondes Grenoble",
+  "ville": "Marseille",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-175",
+  "nom": "Association du Parc Lyon",
+  "ville": "Arles",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-176",
+  "nom": "Compagnie du Verger Montreuil",
+  "ville": "Brest",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-177",
+  "nom": "Compagnie du Moulin Rennes",
+  "ville": "Clermont-Ferrand",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-178",
+  "nom": "Centre des Jardins Rennes",
+  "ville": "Saint-Denis",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-179",
+  "nom": "Centre des Brumes Toulouse",
+  "ville": "Bordeaux",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-180",
+  "nom": "Maison des Forges Lyon",
+  "ville": "Strasbourg",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-181",
+  "nom": "Théâtre du Territoire Grenoble",
+  "ville": "Pantin",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-182",
+  "nom": "Maison du Canal Saint-Denis",
+  "ville": "Clermont-Ferrand",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-183",
+  "nom": "Maison du Verger Pantin",
+  "ville": "Grenoble",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-184",
+  "nom": "Collectif du Levant Rennes",
+  "ville": "Lyon",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-185",
+  "nom": "Maison du Territoire Strasbourg",
+  "ville": "Saint-Denis",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-186",
+  "nom": "Théâtre du Levant Strasbourg",
+  "ville": "Rennes",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-187",
+  "nom": "Compagnie des Marées Pantin",
+  "ville": "Marseille",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-188",
+  "nom": "Association des Ateliers Strasbourg",
+  "ville": "Marseille",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-189",
+  "nom": "Musée des Jardins Lyon",
+  "ville": "Arles",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-190",
+  "nom": "Galerie des Jardins Arles",
+  "ville": "Lyon",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-191",
+  "nom": "Association des Sources Lille",
+  "ville": "Lille",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-192",
+  "nom": "Association des Résonances Grenoble",
+  "ville": "Lille",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-193",
+  "nom": "Festival des Sources Marseille",
+  "ville": "Saint-Denis",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-194",
+  "nom": "Association des Aubes Saint-Denis",
+  "ville": "Bordeaux",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-195",
+  "nom": "Compagnie des Ondes Bordeaux",
+  "ville": "Nantes",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-196",
+  "nom": "Galerie du Phare Brest",
+  "ville": "Clermont-Ferrand",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-197",
+  "nom": "Théâtre du Phare Bordeaux",
+  "ville": "Pantin",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-198",
+  "nom": "Festival du Rivage Nantes",
+  "ville": "Grenoble",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-199",
+  "nom": "Centre du Levant Montreuil",
+  "ville": "Pantin",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-200",
+  "nom": "Association du Sillon Strasbourg",
+  "ville": "Arles",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-201",
+  "nom": "Espace du Canal Arles",
+  "ville": "Clermont-Ferrand",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-202",
+  "nom": "Galerie des Ateliers Grenoble",
+  "ville": "Rennes",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-203",
+  "nom": "Maison des Jardins Strasbourg",
+  "ville": "Rennes",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-204",
+  "nom": "Compagnie du Territoire Toulouse",
+  "ville": "Clermont-Ferrand",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-205",
+  "nom": "Centre des Ondes Lille",
+  "ville": "Grenoble",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-206",
+  "nom": "Théâtre des Aubes Pantin",
+  "ville": "Marseille",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-207",
+  "nom": "Théâtre du Phare Grenoble",
+  "ville": "Rennes",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-208",
+  "nom": "Théâtre du Pont Marseille",
+  "ville": "Strasbourg",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-209",
+  "nom": "Galerie des Ondes Nantes",
+  "ville": "Arles",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-210",
+  "nom": "Collectif du Sillon Strasbourg",
+  "ville": "Brest",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-211",
+  "nom": "Compagnie des Jardins Nantes",
+  "ville": "Montreuil",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-212",
+  "nom": "Galerie du Sillon Arles",
+  "ville": "Bordeaux",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-213",
+  "nom": "Maison du Moulin Grenoble",
+  "ville": "Rennes",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-214",
+  "nom": "Association des Sources Brest",
+  "ville": "Marseille",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-215",
+  "nom": "Collectif du Moulin Lille",
+  "ville": "Strasbourg",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-216",
+  "nom": "Centre du Pont Grenoble",
+  "ville": "Pantin",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-217",
+  "nom": "Théâtre des Cimes Lille",
+  "ville": "Marseille",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-218",
+  "nom": "Festival des Sources Lyon",
+  "ville": "Pantin",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-219",
+  "nom": "Théâtre des Sources Lille",
+  "ville": "Marseille",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-220",
+  "nom": "Festival des Forges Arles",
+  "ville": "Rennes",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-221",
+  "nom": "Musée des Sources Brest",
+  "ville": "Grenoble",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-222",
+  "nom": "Galerie des Résonances Toulouse",
+  "ville": "Marseille",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-223",
+  "nom": "Compagnie du Rivage Bordeaux",
+  "ville": "Lyon",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-224",
+  "nom": "Festival des Jardins Marseille",
+  "ville": "Marseille",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-225",
+  "nom": "Compagnie du Verger Nantes",
+  "ville": "Pantin",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-226",
+  "nom": "Festival des Marées Marseille",
+  "ville": "Strasbourg",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-227",
+  "nom": "Festival du Verger Bordeaux",
+  "ville": "Rennes",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-228",
+  "nom": "Festival du Canal Clermont-Ferrand",
+  "ville": "Nantes",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-229",
+  "nom": "Théâtre des Marées Lille",
+  "ville": "Lyon",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-230",
+  "nom": "Espace des Ondes Saint-Denis",
+  "ville": "Rennes",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-231",
+  "nom": "Compagnie du Phare Clermont-Ferrand",
+  "ville": "Brest",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-232",
+  "nom": "Association des Forges Lille",
+  "ville": "Pantin",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-233",
+  "nom": "Musée des Cimes Lyon",
+  "ville": "Pantin",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-234",
+  "nom": "Musée des Cimes Pantin",
+  "ville": "Rennes",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-235",
+  "nom": "Centre des Marées Rennes",
+  "ville": "Clermont-Ferrand",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-236",
+  "nom": "Maison du Moulin Clermont-Ferrand",
+  "ville": "Strasbourg",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-237",
+  "nom": "Centre du Territoire Strasbourg",
+  "ville": "Montreuil",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-238",
+  "nom": "Collectif du Territoire Toulouse",
+  "ville": "Pantin",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-239",
+  "nom": "Galerie des Marées Strasbourg",
+  "ville": "Rennes",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-240",
+  "nom": "Espace des Jardins Strasbourg",
+  "ville": "Grenoble",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-241",
+  "nom": "Espace des Aubes Clermont-Ferrand",
+  "ville": "Montreuil",
+  "type": "lieu"
+ },
+ {
+  "code": "ORG-242",
+  "nom": "Espace des Jardins Saint-Denis",
+  "ville": "Brest",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-243",
+  "nom": "Espace du Territoire Arles",
+  "ville": "Toulouse",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-244",
+  "nom": "Théâtre des Ondes Saint-Denis",
+  "ville": "Lyon",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-245",
+  "nom": "Festival du Parc Strasbourg",
+  "ville": "Grenoble",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-246",
+  "nom": "Espace des Jardins Marseille",
+  "ville": "Clermont-Ferrand",
+  "type": "réseau"
+ },
+ {
+  "code": "ORG-247",
+  "nom": "Galerie des Marées Rennes",
+  "ville": "Saint-Denis",
+  "type": "compagnie"
+ },
+ {
+  "code": "ORG-248",
+  "nom": "Centre du Phare Montreuil",
+  "ville": "Arles",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-249",
+  "nom": "Collectif du Parc Clermont-Ferrand",
+  "ville": "Strasbourg",
+  "type": "collectif"
+ },
+ {
+  "code": "ORG-250",
+  "nom": "Collectif du Rivage Arles",
+  "ville": "Bordeaux",
+  "type": "réseau"
+ }
+]

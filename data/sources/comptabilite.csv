@@ -1,0 +1,601 @@
+ecriture_id,code_org,organisme,date,montant,sens
+ECR-0001,,Association des Sources Brest,09/04/2027,8064.37,dépense
+ECR-0002,ORG-146,GALERIE DU CANAL TOULOUSE,2027-10-10,"4 177,50 €",recette
+ECR-0003,ORG-183,Maison du Verger Pantin,11/05/2027,6324.08,recette
+ECR-0004,,Espace des Ondes Lyon,18.10.2027,3866.62,recette
+ECR-0005,ORG-218,Festival des Sources Lyon,2027-05-13,"1 130,43 €",dépense
+ECR-0006,ORG-192,Association des Résonances Grenoble,2027-07-28,2881.77,recette
+ECR-0007,ORG-213,Maison du Moulin Grenoble,16.03.2027,"5 743,89 €",dépense
+ECR-0008,ORG-183,maison du verger pantin,02.05.2027,"8 526,00 €",recette
+ECR-0009,ORG-018,Galerie des Jardins Rennes,27.03.2027,357.52,recette
+ECR-0010,,FESTIVAL DES ONDES LYON,04.11.2027,607.16,recette
+ECR-0011,ORG-219,Théâtre des Sources Lille,2027-01-08,8800.37,dépense
+ECR-0012,ORG-214,ASSOCIATION DES SOURCES BREST,28.12.2027,6442.83,recette
+ECR-0013,ORG-067,Maison des Ondes Pantin,09/11/2027,7526.7,dépense
+ECR-0014,ORG-211,COMPAGNIE DES JARDINS NANTES,10/02/2027,5486.36,recette
+ECR-0015,ORG-149,Musée du Territoire Marseille,18/05/2027,7877.23,dépense
+ECR-0016,ORG-220,FESTIVAL DES FORGES ARLES,05.07.2027,"6 600,18 €",dépense
+ECR-0017,ORG-089,Collectif du Phare Toulouse,2027-11-28,7364.00,recette
+ECR-0018,ORG-228,FESTIVAL DU CANAL CLERMONT-FERRAND,16/09/2027,1903.48,recette
+ECR-0019,ORG-165,Festival des Brumes Grenoble,2027-06-14,"6 734,67 €",recette
+ECR-0020,,Compagnie du Phare Clermont-Ferrand,2027-07-25,"2 037,26 €",dépense
+ECR-0021,,Maison des Ateliers Rennes,19.06.2027,6775.2,dépense
+ECR-0022,ORG-065,galerie des sources nantes,25/06/2027,5749.20,dépense
+ECR-0023,,Théâtre des Ondes Nantes,20.01.2027,2641.57,recette
+ECR-0024,ORG-210,Collectif du Sillon Strasbourg,26/07/2027,4079.79,dépense
+ECR-0025,ORG-072,Galerie des Cimes Clermont-Ferrand,05/07/2027,7309.9,recette
+ECR-0026,ORG-071,Musée du Sillon Strasbourg,02.06.2027,"5 569,80 €",recette
+ECR-0027,,Festival des Forges Arles,2027-08-23,115.16,dépense
+ECR-0028,ORG-046,MAISON DES FORGES LILLE,02.02.2027,"129,00 €",recette
+ECR-0029,,Association des Jardins Bordeaux,07/01/2027,7942.02,dépense
+ECR-0030,ORG-204,Compagnie du Territoire Toulouse,20/02/2027,7766.85,recette
+ECR-0031,ORG-173,Centre des Résonances Toulouse,09/05/2027,"4 343,57 €",recette
+ECR-0032,ORG-099,Galerie du Rivage Montreuil,08.12.2027,"1 581,98 €",recette
+ECR-0033,ORG-004,Galerie du Verger Nantes,24.01.2027,6731.27,recette
+ECR-0034,ORG-197,Théâtre du Phare Bordeaux,2027-09-06,493.93,dépense
+ECR-0035,ORG-179,Centre des Brumes Toulouse,10.08.2027,"7 417,66 €",recette
+ECR-0036,ORG-030,Galerie des Sources Bordeaux,2027-12-28,52.7,dépense
+ECR-0037,,Compagnie des Jardins Nantes,2027-04-22,"6 969,84 €",dépense
+ECR-0038,ORG-209,Galerie des Ondes Nantes,06/08/2027,2348.33,recette
+ECR-0039,ORG-111,Festival des Ateliers Montreuil,02/09/2027,6316.46,recette
+ECR-0040,ORG-025,Maison des Forges Rennes,12.07.2027,6365.39,recette
+ECR-0041,,Compagnie du Phare Clermont-Ferrand,09/01/2027,6683.31,recette
+ECR-0042,ORG-174,Galerie des Ondes Grenoble,21/09/2027,"8 711,65 €",dépense
+ECR-0043,ORG-116,Théâtre des Ondes Nantes,03.12.2027,8537.53,dépense
+ECR-0044,,Centre du Territoire Strasbourg,03/10/2027,1859.5,dépense
+ECR-0045,,Maison du Moulin Grenoble,09.08.2027,4197.2,dépense
+ECR-0046,,MAISON DES ONDES MARSEILLE,2027-06-19,4402.01,recette
+ECR-0047,ORG-022,COLLECTIF DU PONT LILLE,2027-09-06,"7 241,04 €",dépense
+ECR-0048,ORG-164,compagnie du canal toulouse,03.11.2027,3069.82,dépense
+ECR-0049,ORG-101,Théâtre du Phare Saint-Denis,04/05/2027,"8 436,82 €",recette
+ECR-0050,ORG-061,Maison des Ateliers Toulouse,28.10.2027,"7 536,88 €",recette
+ECR-0051,,compagnie du rivage marseille,04/09/2027,7006.09,dépense
+ECR-0052,,Musée des Cimes Pantin,14/03/2027,4734.47,recette
+ECR-0053,ORG-189,musée des jardins lyon,2027-10-24,3333.6,dépense
+ECR-0054,ORG-147,collectif du canal saint-denis,16.12.2027,1546.05,dépense
+ECR-0055,ORG-073,Compagnie du Levant Clermont-Ferrand,27.03.2027,1119.07,recette
+ECR-0056,ORG-016,COLLECTIF DES FORGES GRENOBLE,2027-12-01,7290.12,recette
+ECR-0057,ORG-006,Galerie du Moulin Marseille,2027-05-21,7768.49,recette
+ECR-0058,ORG-201,Espace du Canal Arles,11.06.2027,3982.36,dépense
+ECR-0059,ORG-239,Galerie des Marées Strasbourg,05.08.2027,"3 406,44 €",recette
+ECR-0060,,Association du Moulin Pantin,2027-02-17,"3 787,32 €",dépense
+ECR-0061,ORG-025,Maison des Forges Rennes,2027-04-01,6101.69,recette
+ECR-0062,ORG-112,Compagnie des Sources Marseille,12/05/2027,2991.28,recette
+ECR-0063,,centre des cimes pantin,2027-05-20,1595.59,recette
+ECR-0064,ORG-151,Centre des Sources Lyon,2027-08-04,2011.93,dépense
+ECR-0065,ORG-051,CENTRE DES SOURCES MONTREUIL,21/04/2027,934.14,dépense
+ECR-0066,,ESPACE DU PONT CLERMONT-FERRAND,12.01.2027,"1 787,61 €",recette
+ECR-0067,ORG-155,Maison du Sillon Strasbourg,18/01/2027,1637.59,recette
+ECR-0068,ORG-036,Musée des Ondes Strasbourg,2027-12-08,1466.81,recette
+ECR-0069,ORG-044,Maison des Sources Lille,05/04/2027,"8 444,08 €",recette
+ECR-0070,ORG-066,Théâtre des Ondes Clermont-Ferrand,2027-06-26,"7 231,73 €",dépense
+ECR-0071,ORG-129,Festival des Ondes Strasbourg,22.10.2027,4196.20,recette
+ECR-0072,ORG-107,Théâtre du Pont Lille,11.12.2027,"1 227,21 €",recette
+ECR-0073,ORG-001,Musée des Ateliers Nantes,2027-02-03,1505.4,dépense
+ECR-0074,,MUSEE DES BRUMES TOULOUSE,21/03/2027,7640.06,recette
+ECR-0075,ORG-232,Association des Forges Lille,2027-12-04,"7 608,18 €",recette
+ECR-0076,ORG-104,Festival des Brumes Rennes,26/12/2027,"2 310,73 €",recette
+ECR-0077,ORG-089,Collectif du Phare Toulouse,2027-10-12,918.45,recette
+ECR-0078,,COMPAGNIE DU LEVANT CLERMONT-FERRAND,2027-08-20,"4 837,34 €",dépense
+ECR-0079,ORG-204,compagnie du territoire toulouse,11.02.2027,8895.57,dépense
+ECR-0080,ORG-108,ASSOCIATION DU VERGER BORDEAUX,2027-04-10,7317.88,dépense
+ECR-0081,,GALERIE DES ATELIERS GRENOBLE,2027-04-12,4577.51,dépense
+ECR-0082,ORG-175,Association du Parc Lyon,09/09/2027,3709.30,dépense
+ECR-0083,,Maison des Forges Rennes,15/08/2027,3818.59,dépense
+ECR-0084,ORG-205,Centre des Ondes Lille,07/12/2027,6428.81,recette
+ECR-0085,ORG-137,Centre des Cimes Saint-Denis,01/05/2027,160.22,recette
+ECR-0086,ORG-073,COMPAGNIE DU LEVANT CLERMONT-FERRAND,18/08/2027,5673.95,recette
+ECR-0087,ORG-123,théâtre du verger bordeaux,11.04.2027,6214.38,recette
+ECR-0088,ORG-117,Centre du Rivage Saint-Denis,24.10.2027,6115.11,recette
+ECR-0089,ORG-237,Centre du Territoire Strasbourg,2027-05-15,"792,62 €",dépense
+ECR-0090,ORG-165,FESTIVAL DES BRUMES GRENOBLE,16.12.2027,"2 147,31 €",dépense
+ECR-0091,ORG-183,Maison du Verger Pantin,01.12.2027,1590.5,recette
+ECR-0092,ORG-094,GALERIE DES FORGES ARLES,03.03.2027,7415.65,dépense
+ECR-0093,ORG-245,Festival du Parc Strasbourg,27/07/2027,"7 831,02 €",recette
+ECR-0094,ORG-129,FESTIVAL DES ONDES STRASBOURG,2027-04-19,1335.03,dépense
+ECR-0095,ORG-248,Centre du Phare Montreuil,13.07.2027,"8 938,29 €",recette
+ECR-0096,ORG-058,Maison du Sillon Saint-Denis,25/10/2027,5957.84,recette
+ECR-0097,,ASSOCIATION DU MOULIN PANTIN,2027-09-15,2621.35,recette
+ECR-0098,ORG-039,Galerie du Rivage Marseille,2027-06-12,"7 484,68 €",recette
+ECR-0099,ORG-070,Association du Verger Rennes,2027-06-21,5430.63,recette
+ECR-0100,ORG-033,MUSEE DES BRUMES TOULOUSE,2027-10-28,"3 592,83 €",recette
+ECR-0101,,GALERIE DU SILLON ARLES,2027-05-17,8734.02,recette
+ECR-0102,,Théâtre du Pont Marseille,2027-11-12,"2 049,07 €",recette
+ECR-0103,,musée du territoire marseille,24/11/2027,4125.14,recette
+ECR-0104,ORG-119,Musée du Canal Grenoble,2027-08-17,3626.47,dépense
+ECR-0105,ORG-146,Galerie du Canal Toulouse,13/07/2027,6821.88,recette
+ECR-0106,ORG-138,Collectif du Rivage Pantin,2027-11-22,4872.69,recette
+ECR-0107,ORG-227,Festival du Verger Bordeaux,2027-06-23,"4 954,27 €",dépense
+ECR-0108,,CENTRE DU RIVAGE SAINT-DENIS,23/08/2027,"779,37 €",dépense
+ECR-0109,ORG-238,Collectif du Territoire Toulouse,2027-03-20,6909.09,dépense
+ECR-0110,ORG-044,Maison des Sources Lille,27/07/2027,2451.48,dépense
+ECR-0111,,compagnie du canal toulouse,2027-06-09,"5 220,10 €",recette
+ECR-0112,ORG-228,festival du canal clermont-ferrand,19.06.2027,4580.9,dépense
+ECR-0113,ORG-142,Collectif du Moulin Strasbourg,2027-01-16,"8 838,04 €",recette
+ECR-0114,,Espace des Ondes Bordeaux,2027-03-13,5216.66,recette
+ECR-0115,ORG-153,Théâtre des Cimes Grenoble,27.07.2027,1214.51,dépense
+ECR-0116,ORG-003,Collectif du Canal Rennes,02.11.2027,"6 378,05 €",recette
+ECR-0117,ORG-160,Espace des Résonances Strasbourg,26.08.2027,3502.28,dépense
+ECR-0118,ORG-041,ESPACE DES MAREES BORDEAUX,25.02.2027,"3 664,54 €",recette
+ECR-0119,ORG-043,MUSEE DES MAREES BORDEAUX,24.09.2027,1703.07,dépense
+ECR-0120,ORG-096,Festival du Sillon Bordeaux,2027-07-27,"1 646,04 €",recette
+ECR-0121,ORG-042,Musée des Aubes Toulouse,19/10/2027,4521.54,dépense
+ECR-0122,ORG-163,FESTIVAL DES BRUMES SAINT-DENIS,2027-01-27,"6 981,47 €",recette
+ECR-0123,ORG-024,Maison du Rivage Lille,2027-01-06,1925.74,recette
+ECR-0124,ORG-174,galerie des ondes grenoble,17.07.2027,5028.5,recette
+ECR-0125,ORG-130,Théâtre du Phare Marseille,2027-08-01,"3 144,96 €",recette
+ECR-0126,,Association des Ateliers Strasbourg,25/09/2027,5624.28,recette
+ECR-0127,ORG-149,musée du territoire marseille,06.10.2027,1758.25,dépense
+ECR-0128,ORG-206,Théâtre des Aubes Pantin,2027-12-28,1885.96,recette
+ECR-0129,ORG-164,Compagnie du Canal Toulouse,24.01.2027,3893.98,dépense
+ECR-0130,ORG-108,Association du Verger Bordeaux,22.03.2027,"244,75 €",recette
+ECR-0131,ORG-119,Musée du Canal Grenoble,09.08.2027,"8 627,69 €",dépense
+ECR-0132,,centre des marées rennes,21/12/2027,"4 132,02 €",recette
+ECR-0133,,Espace du Territoire Arles,2027-12-17,1318.42,recette
+ECR-0134,,Centre du Sillon Clermont-Ferrand,08/04/2027,1814.97,dépense
+ECR-0135,,Espace des Brumes Montreuil,11/09/2027,2487.36,recette
+ECR-0136,ORG-134,Collectif du Phare Strasbourg,07/02/2027,"8 656,38 €",dépense
+ECR-0137,ORG-186,Théâtre du Levant Strasbourg,12.08.2027,1444.45,recette
+ECR-0138,,FESTIVAL DES SOURCES MARSEILLE,10.11.2027,7690.24,dépense
+ECR-0139,,GALERIE DU MOULIN STRASBOURG,2027-02-20,194.10,recette
+ECR-0140,ORG-126,CENTRE DU CANAL RENNES,14/04/2027,"7 112,44 €",dépense
+ECR-0141,,centre du rivage arles,2027-12-07,3790.16,recette
+ECR-0142,,festival des sources lyon,04.04.2027,8735.51,dépense
+ECR-0143,ORG-045,Maison des Ondes Marseille,23/10/2027,5045.94,recette
+ECR-0144,ORG-037,Musée des Aubes Clermont-Ferrand,02/04/2027,131.85,dépense
+ECR-0145,ORG-194,ASSOCIATION DES AUBES SAINT-DENIS,25.05.2027,"7 401,26 €",recette
+ECR-0146,ORG-027,espace des brumes saint-denis,08.03.2027,"1 162,08 €",dépense
+ECR-0147,ORG-169,COMPAGNIE DU LEVANT BREST,07/08/2027,"3 054,10 €",recette
+ECR-0148,,FESTIVAL DES ONDES LYON,2027-09-26,8091.15,recette
+ECR-0149,ORG-083,Théâtre des Ateliers Saint-Denis,2027-05-12,"4 438,42 €",dépense
+ECR-0150,ORG-117,Centre du Rivage Saint-Denis,11.04.2027,6170.61,recette
+ECR-0151,,musée des jardins lyon,06/07/2027,4107.91,recette
+ECR-0152,ORG-248,centre du phare montreuil,09/06/2027,2108.34,recette
+ECR-0153,ORG-117,Centre du Rivage Saint-Denis,25/03/2027,"413,11 €",recette
+ECR-0154,,MAISON DES FORGES LILLE,21.06.2027,"4 609,71 €",recette
+ECR-0155,ORG-245,Festival du Parc Strasbourg,27.06.2027,2522.56,recette
+ECR-0156,ORG-036,Musée des Ondes Strasbourg,21.05.2027,7538.18,dépense
+ECR-0157,ORG-008,COLLECTIF DU PARC ARLES,2027-05-26,"3 486,04 €",dépense
+ECR-0158,ORG-135,Espace du Levant Nantes,17/02/2027,"739,52 €",dépense
+ECR-0159,ORG-181,THEATRE DU TERRITOIRE GRENOBLE,28/06/2027,"1 438,46 €",recette
+ECR-0160,,Festival des Ondes Lyon,02/02/2027,"2 585,15 €",dépense
+ECR-0161,,Collectif des Marées Saint-Denis,12.02.2027,"2 925,32 €",recette
+ECR-0162,ORG-152,Festival du Canal Nantes,03.11.2027,1507.88,recette
+ECR-0163,ORG-200,ASSOCIATION DU SILLON STRASBOURG,04/12/2027,5733.76,dépense
+ECR-0164,ORG-176,Compagnie du Verger Montreuil,20/07/2027,"2 195,58 €",dépense
+ECR-0165,ORG-058,Maison du Sillon Saint-Denis,2027-11-10,"502,06 €",dépense
+ECR-0166,,MUSEE DES ATELIERS NANTES,16.12.2027,5190.52,dépense
+ECR-0167,,Musée du Sillon Clermont-Ferrand,10/07/2027,7521.2,recette
+ECR-0168,ORG-154,Association des Résonances Arles,2027-04-03,"4 439,43 €",recette
+ECR-0169,,Espace du Levant Nantes,09.10.2027,6240.06,recette
+ECR-0170,ORG-098,GALERIE DU SILLON MARSEILLE,2027-06-11,"4 699,10 €",recette
+ECR-0171,ORG-092,Espace des Brumes Clermont-Ferrand,09/08/2027,"332,52 €",dépense
+ECR-0172,,GALERIE DU PARC LYON,2027-08-12,8732.56,dépense
+ECR-0173,ORG-130,Théâtre du Phare Marseille,27/06/2027,7256.44,recette
+ECR-0174,ORG-029,ASSOCIATION DES SOURCES RENNES,25.12.2027,803.77,recette
+ECR-0175,ORG-153,THEATRE DES CIMES GRENOBLE,04.01.2027,3323.1,recette
+ECR-0176,,Compagnie des Brumes Clermont-Ferrand,14/11/2027,879.51,recette
+ECR-0177,ORG-205,centre des ondes lille,27.03.2027,262.2,dépense
+ECR-0178,ORG-158,Musée du Rivage Rennes,2027-04-02,5415.25,recette
+ECR-0179,ORG-030,Galerie des Sources Bordeaux,2027-12-05,5129.9,dépense
+ECR-0180,ORG-191,Association des Sources Lille,27/08/2027,"2 712,73 €",dépense
+ECR-0181,ORG-164,Compagnie du Canal Toulouse,10/08/2027,5077.98,recette
+ECR-0182,ORG-036,Musée des Ondes Strasbourg,2027-10-24,"6 029,45 €",recette
+ECR-0183,,Musée du Phare Saint-Denis,14/04/2027,448.66,recette
+ECR-0184,ORG-029,Association des Sources Rennes,16/05/2027,"3 944,97 €",dépense
+ECR-0185,,Théâtre du Canal Lyon,05/04/2027,7929.58,recette
+ECR-0186,ORG-058,maison du sillon saint-denis,02/02/2027,"4 120,03 €",recette
+ECR-0187,ORG-148,ESPACE DES CIMES RENNES,2027-01-10,"4 492,77 €",dépense
+ECR-0188,,GALERIE DU VERGER NANTES,2027-11-15,2926.63,dépense
+ECR-0189,ORG-197,Théâtre du Phare Bordeaux,2027-03-20,1168.6,recette
+ECR-0190,ORG-103,Compagnie du Verger Lille,06/12/2027,7401.22,recette
+ECR-0191,ORG-028,Centre du Verger Brest,19/07/2027,"404,35 €",dépense
+ECR-0192,,Centre du Verger Brest,2027-09-06,5343.70,dépense
+ECR-0193,ORG-229,Théâtre des Marées Lille,2027-04-16,8206.19,dépense
+ECR-0194,ORG-215,Collectif du Moulin Lille,2027-12-08,"4 261,38 €",recette
+ECR-0195,ORG-107,Théâtre du Pont Lille,2027-03-25,"1 981,50 €",dépense
+ECR-0196,ORG-233,Musée des Cimes Lyon,2027-09-17,736.62,dépense
+ECR-0197,ORG-122,Galerie des Ateliers Pantin,2027-07-26,"8 197,55 €",recette
+ECR-0198,ORG-135,espace du levant nantes,08.01.2027,5841.6,recette
+ECR-0199,,GALERIE DES CIMES CLERMONT-FERRAND,02/08/2027,3766.72,recette
+ECR-0200,,Collectif du Rivage Arles,18.12.2027,6782.54,recette
+ECR-0201,ORG-037,MUSEE DES AUBES CLERMONT-FERRAND,09/12/2027,6703.62,dépense
+ECR-0202,ORG-023,festival du parc arles,11.07.2027,2503.03,recette
+ECR-0203,ORG-053,Collectif des Résonances Rennes,22.07.2027,532.88,dépense
+ECR-0204,ORG-109,MAISON DES CIMES LYON,17.01.2027,4512.81,dépense
+ECR-0205,ORG-049,THEATRE DU CANAL MARSEILLE,2027-04-19,4145.13,recette
+ECR-0206,,Centre du Moulin Toulouse,18.09.2027,1070.13,recette
+ECR-0207,ORG-039,Galerie du Rivage Marseille,07/09/2027,"3 887,84 €",recette
+ECR-0208,ORG-078,MAISON DES SOURCES ARLES,2027-08-05,7087.19,dépense
+ECR-0209,ORG-096,Festival du Sillon Bordeaux,17/09/2027,330.45,dépense
+ECR-0210,ORG-055,THEATRE DU LEVANT CLERMONT-FERRAND,27/12/2027,5633.14,recette
+ECR-0211,ORG-157,COLLECTIF DU PONT MARSEILLE,15/03/2027,2403.60,dépense
+ECR-0212,ORG-017,CENTRE DES BRUMES LYON,11.11.2027,2189.18,dépense
+ECR-0213,ORG-087,Centre du Canal Pantin,07/08/2027,"5 344,04 €",recette
+ECR-0214,,Collectif du Parc Clermont-Ferrand,2027-02-10,"8 920,84 €",recette
+ECR-0215,,Galerie des Forges Clermont-Ferrand,05.10.2027,"8 123,64 €",recette
+ECR-0216,,Espace des Résonances Strasbourg,01.05.2027,8468.39,recette
+ECR-0217,,COLLECTIF DU PHARE TOULOUSE,2027-11-24,7755.54,recette
+ECR-0218,,ASSOCIATION DES AUBES SAINT-DENIS,23.11.2027,"8 078,37 €",recette
+ECR-0219,ORG-048,Espace des Ondes Bordeaux,12.11.2027,"4 462,40 €",recette
+ECR-0220,ORG-002,Association du Canal Marseille,01.03.2027,5527.05,recette
+ECR-0221,,Compagnie des Sources Marseille,18.11.2027,4801.7,recette
+ECR-0222,,Collectif du Phare Strasbourg,05.07.2027,"3 291,56 €",dépense
+ECR-0223,ORG-198,Festival du Rivage Nantes,2027-11-17,4048.21,recette
+ECR-0224,,FESTIVAL DES SOURCES MARSEILLE,21/01/2027,2732.24,dépense
+ECR-0225,,galerie des sources montreuil,10.04.2027,"8 007,50 €",dépense
+ECR-0226,,Compagnie des Sources Marseille,24.01.2027,3292.99,recette
+ECR-0227,ORG-115,ASSOCIATION DU MOULIN PANTIN,27.04.2027,"2 215,26 €",dépense
+ECR-0228,ORG-080,maison du canal brest,2027-04-04,"356,48 €",recette
+ECR-0229,ORG-218,Festival des Sources Lyon,17/10/2027,8001.52,recette
+ECR-0230,,Maison des Jardins Strasbourg,03.12.2027,8457.21,recette
+ECR-0231,ORG-007,Centre des Ateliers Grenoble,11.12.2027,365.36,dépense
+ECR-0232,ORG-036,MUSEE DES ONDES STRASBOURG,15.12.2027,"5 869,73 €",recette
+ECR-0233,,Théâtre des Cimes Grenoble,2027-06-05,"1 018,90 €",dépense
+ECR-0234,ORG-024,Maison du Rivage Lille,12/01/2027,5765.33,recette
+ECR-0235,,ASSOCIATION DU MOULIN PANTIN,11.11.2027,"2 864,51 €",recette
+ECR-0236,ORG-172,ASSOCIATION DU PHARE SAINT-DENIS,2027-07-23,"7 599,66 €",recette
+ECR-0237,ORG-162,Espace des Brumes Brest,2027-02-25,2238.68,recette
+ECR-0238,ORG-004,GALERIE DU VERGER NANTES,2027-02-24,3966.78,dépense
+ECR-0239,ORG-169,Compagnie du Levant Brest,06.12.2027,3834.63,recette
+ECR-0240,ORG-002,ASSOCIATION DU CANAL MARSEILLE,22/02/2027,"8 892,88 €",dépense
+ECR-0241,ORG-242,Espace des Jardins Saint-Denis,22.05.2027,2081.96,dépense
+ECR-0242,ORG-155,Maison du Sillon Strasbourg,12/02/2027,802.62,recette
+ECR-0243,ORG-030,Galerie des Sources Bordeaux,17.06.2027,3336.22,recette
+ECR-0244,ORG-017,Centre des Brumes Lyon,2027-05-10,"238,09 €",dépense
+ECR-0245,ORG-078,MAISON DES SOURCES ARLES,08.08.2027,7518.51,dépense
+ECR-0246,ORG-220,Festival des Forges Arles,2027-12-06,1088.46,recette
+ECR-0247,ORG-068,Maison du Phare Pantin,2027-11-09,4709.77,recette
+ECR-0248,ORG-249,Collectif du Parc Clermont-Ferrand,08.10.2027,"674,22 €",dépense
+ECR-0249,,Festival des Brumes Saint-Denis,2027-03-28,6974.5,dépense
+ECR-0250,ORG-088,festival du moulin montreuil,16/05/2027,7062.01,dépense
+ECR-0251,ORG-154,Association des Résonances Arles,15/07/2027,4733.96,recette
+ECR-0252,ORG-230,Espace des Ondes Saint-Denis,27/04/2027,"5 401,35 €",recette
+ECR-0253,ORG-155,Maison du Sillon Strasbourg,22/04/2027,6780.85,dépense
+ECR-0254,,COLLECTIF DU PONT MARSEILLE,2027-04-15,7800.63,recette
+ECR-0255,,Théâtre des Ateliers Saint-Denis,17/07/2027,"2 415,92 €",dépense
+ECR-0256,ORG-037,MUSEE DES AUBES CLERMONT-FERRAND,2027-09-03,7940.14,dépense
+ECR-0257,ORG-111,Festival des Ateliers Montreuil,2027-02-04,7770.47,recette
+ECR-0258,ORG-052,Musée des Résonances Lyon,2027-04-14,1489.90,dépense
+ECR-0259,,Galerie des Sources Nantes,2027-02-05,1707.18,dépense
+ECR-0260,ORG-212,Galerie du Sillon Arles,2027-10-22,1695.85,dépense
+ECR-0261,ORG-066,Théâtre des Ondes Clermont-Ferrand,05/08/2027,7408.94,dépense
+ECR-0262,ORG-173,Centre des Résonances Toulouse,13.02.2027,"8 859,40 €",dépense
+ECR-0263,ORG-062,CENTRE DU RIVAGE ARLES,19.08.2027,"4 334,03 €",recette
+ECR-0264,ORG-171,COMPAGNIE DES BRUMES SAINT-DENIS,2027-01-05,1479.99,recette
+ECR-0265,ORG-090,Association du Parc Strasbourg,22.03.2027,1305.98,dépense
+ECR-0266,ORG-026,COMPAGNIE DU SILLON BORDEAUX,2027-11-05,6800.0,dépense
+ECR-0267,ORG-035,Compagnie des Sources Brest,03.12.2027,6450.63,recette
+ECR-0268,ORG-139,GALERIE DU MOULIN STRASBOURG,2027-10-27,5114.65,dépense
+ECR-0269,ORG-083,Théâtre des Ateliers Saint-Denis,07.10.2027,"1 674,38 €",recette
+ECR-0270,ORG-186,Théâtre du Levant Strasbourg,26/12/2027,"1 635,58 €",dépense
+ECR-0271,,Collectif du Canal Saint-Denis,2027-01-02,8017.02,dépense
+ECR-0272,,FESTIVAL DES ONDES BORDEAUX,03/08/2027,"5 080,69 €",dépense
+ECR-0273,,Centre du Rivage Arles,2027-04-27,7158.45,recette
+ECR-0274,,Collectif du Moulin Lille,25.04.2027,7637.65,recette
+ECR-0275,ORG-154,ASSOCIATION DES RESONANCES ARLES,11/02/2027,"4 398,35 €",dépense
+ECR-0276,,galerie des forges arles,07.12.2027,8807.29,recette
+ECR-0277,,Centre du Rivage Arles,2027-08-12,324.65,recette
+ECR-0278,ORG-068,Maison du Phare Pantin,2027-06-01,"4 832,35 €",recette
+ECR-0279,ORG-049,Théâtre du Canal Marseille,2027-01-08,"5 113,53 €",dépense
+ECR-0280,,Centre des Sources Lyon,21.08.2027,"8 292,90 €",recette
+ECR-0281,,GALERIE DU LEVANT NANTES,2027-07-10,5591.95,dépense
+ECR-0282,ORG-202,galerie des ateliers grenoble,2027-07-16,5937.47,recette
+ECR-0283,,Musée du Phare Saint-Denis,21.09.2027,1804.41,dépense
+ECR-0284,,Théâtre du Pont Marseille,04.09.2027,"3 693,44 €",dépense
+ECR-0285,ORG-184,Collectif du Levant Rennes,27.08.2027,1823.15,recette
+ECR-0286,ORG-156,Centre des Ateliers Rennes,05.06.2027,730.67,dépense
+ECR-0287,ORG-069,Espace du Canal Rennes,24.08.2027,3095.71,recette
+ECR-0288,ORG-176,COMPAGNIE DU VERGER MONTREUIL,2027-05-27,1932.83,dépense
+ECR-0289,,Association des Aubes Saint-Denis,2027-06-16,"5 667,08 €",recette
+ECR-0290,ORG-197,théâtre du phare bordeaux,2027-03-20,"7 066,91 €",recette
+ECR-0291,ORG-094,Galerie des Forges Arles,27/02/2027,"6 858,74 €",recette
+ECR-0292,ORG-128,Centre du Phare Grenoble,2027-01-20,"3 910,33 €",recette
+ECR-0293,,Centre du Rivage Arles,08.12.2027,"4 738,74 €",dépense
+ECR-0294,ORG-148,Espace des Cimes Rennes,14/09/2027,8903.42,dépense
+ECR-0295,ORG-089,Collectif du Phare Toulouse,16/01/2027,4072.17,recette
+ECR-0296,ORG-191,Association des Sources Lille,2027-02-20,4301.71,recette
+ECR-0297,ORG-148,ESPACE DES CIMES RENNES,2027-04-23,"5 009,26 €",dépense
+ECR-0298,ORG-066,Théâtre des Ondes Clermont-Ferrand,23/04/2027,3197.5,recette
+ECR-0299,,Théâtre du Verger Bordeaux,08/01/2027,"3 085,85 €",recette
+ECR-0300,ORG-130,Théâtre du Phare Marseille,22/12/2027,4104.61,dépense
+ECR-0301,ORG-099,Galerie du Rivage Montreuil,26.07.2027,3575.2,dépense
+ECR-0302,,Maison du Moulin Clermont-Ferrand,02.11.2027,"1 512,34 €",recette
+ECR-0303,ORG-129,Festival des Ondes Strasbourg,19.01.2027,1208.11,recette
+ECR-0304,,Association des Jardins Bordeaux,19.10.2027,7011.21,dépense
+ECR-0305,,théâtre du phare grenoble,21.02.2027,2693.20,recette
+ECR-0306,ORG-193,Festival des Sources Marseille,25/11/2027,3121.53,dépense
+ECR-0307,ORG-238,Collectif du Territoire Toulouse,09.04.2027,422.05,recette
+ECR-0308,,Maison des Ateliers Toulouse,10/03/2027,"898,52 €",recette
+ECR-0309,ORG-125,Festival des Jardins Saint-Denis,17.10.2027,6576.40,recette
+ECR-0310,ORG-116,THEATRE DES ONDES NANTES,2027-09-03,89.02,dépense
+ECR-0311,ORG-150,Association des Aubes Bordeaux,25/09/2027,6282.14,recette
+ECR-0312,ORG-225,compagnie du verger nantes,19.11.2027,3711.16,dépense
+ECR-0313,,MUSEE DES AUBES TOULOUSE,2027-12-01,1366.35,recette
+ECR-0314,,ESPACE DU CANAL RENNES,2027-04-15,"6 249,00 €",dépense
+ECR-0315,,Compagnie du Moulin Rennes,2027-11-15,"5 083,43 €",dépense
+ECR-0316,ORG-054,COMPAGNIE DES FORGES LILLE,2027-11-02,"3 329,42 €",dépense
+ECR-0317,ORG-153,Théâtre des Cimes Grenoble,2027-06-16,2402.39,recette
+ECR-0318,ORG-173,CENTRE DES RESONANCES TOULOUSE,2027-09-07,2909.62,recette
+ECR-0319,ORG-099,GALERIE DU RIVAGE MONTREUIL,2027-11-27,842.59,dépense
+ECR-0320,ORG-102,centre des cimes pantin,2027-06-01,"2 692,30 €",recette
+ECR-0321,,Centre du Sillon Clermont-Ferrand,03/08/2027,"4 096,44 €",dépense
+ECR-0322,ORG-163,Festival des Brumes Saint-Denis,2027-12-10,3841.17,recette
+ECR-0323,ORG-086,Galerie des Marées Lyon,11.04.2027,"6 445,45 €",recette
+ECR-0324,ORG-103,Compagnie du Verger Lille,16.08.2027,6091.69,recette
+ECR-0325,ORG-144,Centre du Sillon Clermont-Ferrand,16.05.2027,8918.00,dépense
+ECR-0326,ORG-101,THEATRE DU PHARE SAINT-DENIS,08/01/2027,8086.93,dépense
+ECR-0327,ORG-063,Collectif des Ateliers Pantin,20/10/2027,6395.39,recette
+ECR-0328,ORG-110,MUSEE DU SILLON CLERMONT-FERRAND,2027-03-17,2250.81,recette
+ECR-0329,ORG-138,Collectif du Rivage Pantin,2027-07-03,2135.31,dépense
+ECR-0330,ORG-035,Compagnie des Sources Brest,27.12.2027,2083.39,recette
+ECR-0331,ORG-119,Musée du Canal Grenoble,06.11.2027,"4 853,67 €",recette
+ECR-0332,ORG-089,Collectif du Phare Toulouse,2027-01-02,141.74,dépense
+ECR-0333,ORG-189,Musée des Jardins Lyon,2027-09-16,"6 169,62 €",recette
+ECR-0334,,Collectif des Forges Rennes,07.07.2027,2776.85,dépense
+ECR-0335,ORG-115,Association du Moulin Pantin,2027-02-07,1924.55,recette
+ECR-0336,,Maison du Sillon Saint-Denis,19/08/2027,4672.31,recette
+ECR-0337,ORG-178,centre des jardins rennes,01.01.2027,6275.94,recette
+ECR-0338,ORG-210,Collectif du Sillon Strasbourg,27/06/2027,"8 933,42 €",recette
+ECR-0339,ORG-092,Espace des Brumes Clermont-Ferrand,17.07.2027,"8 456,13 €",recette
+ECR-0340,ORG-144,Centre du Sillon Clermont-Ferrand,04.04.2027,1126.77,dépense
+ECR-0341,,Maison des Ondes Pantin,25/06/2027,6084.85,dépense
+ECR-0342,ORG-238,collectif du territoire toulouse,22.07.2027,"8 194,79 €",dépense
+ECR-0343,,Espace des Jardins Brest,2027-08-04,"7 273,30 €",recette
+ECR-0344,ORG-088,Festival du Moulin Montreuil,2027-04-08,"5 132,30 €",dépense
+ECR-0345,,Compagnie du Levant Brest,16.07.2027,1090.55,recette
+ECR-0346,ORG-203,MAISON DES JARDINS STRASBOURG,17.02.2027,1188.26,dépense
+ECR-0347,ORG-218,FESTIVAL DES SOURCES LYON,12/10/2027,"1 856,46 €",dépense
+ECR-0348,ORG-093,ESPACE DU PARC RENNES,25.08.2027,4742.61,recette
+ECR-0349,ORG-038,Festival des Forges Nantes,03.05.2027,6274.56,recette
+ECR-0350,ORG-166,MUSEE DES FORGES BORDEAUX,24.04.2027,"1 095,58 €",recette
+ECR-0351,ORG-205,Centre des Ondes Lille,02.08.2027,71.68,dépense
+ECR-0352,ORG-115,ASSOCIATION DU MOULIN PANTIN,12.01.2027,8965.18,recette
+ECR-0353,ORG-224,Festival des Jardins Marseille,01/03/2027,3120.68,dépense
+ECR-0354,ORG-024,Maison du Rivage Lille,18.04.2027,"3 122,20 €",recette
+ECR-0355,ORG-218,Festival des Sources Lyon,14.12.2027,3651.14,dépense
+ECR-0356,,FESTIVAL DES JARDINS MARSEILLE,01.10.2027,"3 276,49 €",recette
+ECR-0357,ORG-064,MAISON DES ATELIERS RENNES,2027-05-28,"8 903,31 €",dépense
+ECR-0358,,Festival des Ondes Strasbourg,2027-04-09,"7 330,91 €",recette
+ECR-0359,,Espace des Aubes Montreuil,2027-07-19,"4 428,46 €",dépense
+ECR-0360,ORG-145,Compagnie des Aubes Nantes,2027-09-25,4226.64,dépense
+ECR-0361,ORG-192,Association des Résonances Grenoble,26/01/2027,"975,99 €",recette
+ECR-0362,ORG-074,Galerie des Sources Montreuil,2027-07-26,7901.83,dépense
+ECR-0363,ORG-093,Espace du Parc Rennes,03.04.2027,5093.69,dépense
+ECR-0364,,Maison des Ateliers Bordeaux,03/01/2027,7561.57,dépense
+ECR-0365,,COMPAGNIE DES SOURCES MARSEILLE,2027-07-18,8178.9,dépense
+ECR-0366,,Centre du Verger Brest,24.06.2027,8820.16,recette
+ECR-0367,ORG-066,Théâtre des Ondes Clermont-Ferrand,2027-09-26,"2 527,34 €",dépense
+ECR-0368,,Maison des Sources Montreuil,21.10.2027,168.41,dépense
+ECR-0369,,Théâtre des Ateliers Saint-Denis,04/02/2027,6020.09,recette
+ECR-0370,,MAISON DES SOURCES MONTREUIL,14.12.2027,1221.38,recette
+ECR-0371,ORG-058,MAISON DU SILLON SAINT-DENIS,2027-10-02,7617.21,dépense
+ECR-0372,ORG-110,Musée du Sillon Clermont-Ferrand,20/12/2027,8412.83,recette
+ECR-0373,ORG-130,THEATRE DU PHARE MARSEILLE,2027-02-04,6570.42,dépense
+ECR-0374,,FESTIVAL DU VERGER BORDEAUX,12.10.2027,7582.43,recette
+ECR-0375,ORG-022,COLLECTIF DU PONT LILLE,21/06/2027,"6 301,53 €",dépense
+ECR-0376,,CENTRE DES MAREES RENNES,2027-12-07,1830.14,recette
+ECR-0377,ORG-047,Festival des Ondes Bordeaux,20/12/2027,4967.8,recette
+ECR-0378,ORG-235,CENTRE DES MAREES RENNES,12/08/2027,4769.38,dépense
+ECR-0379,,Collectif du Canal Rennes,13.09.2027,7070.33,dépense
+ECR-0380,ORG-066,THEATRE DES ONDES CLERMONT-FERRAND,03/05/2027,7910.68,recette
+ECR-0381,ORG-104,Festival des Brumes Rennes,28.07.2027,6986.62,recette
+ECR-0382,ORG-102,Centre des Cimes Pantin,2027-11-24,"2 925,69 €",recette
+ECR-0383,ORG-031,Compagnie du Verger Brest,2027-07-02,1590.83,recette
+ECR-0384,ORG-141,Musée du Phare Saint-Denis,13/07/2027,8858.63,dépense
+ECR-0385,ORG-148,espace des cimes rennes,2027-04-14,"4 210,29 €",dépense
+ECR-0386,,Galerie des Jardins Arles,2027-03-26,3704.78,recette
+ECR-0387,ORG-092,Espace des Brumes Clermont-Ferrand,2027-08-16,"4 410,53 €",recette
+ECR-0388,,Maison du Moulin Clermont-Ferrand,09.10.2027,1458.63,recette
+ECR-0389,,Théâtre des Ondes Saint-Denis,2027-10-27,"3 531,58 €",dépense
+ECR-0390,ORG-091,Maison des Sources Montreuil,2027-07-23,6828.56,recette
+ECR-0391,ORG-181,Théâtre du Territoire Grenoble,2027-04-26,8670.77,dépense
+ECR-0392,,Collectif du Levant Rennes,25/03/2027,"5 276,22 €",dépense
+ECR-0393,,Théâtre du Pont Lille,27.12.2027,5880.1,recette
+ECR-0394,ORG-247,Galerie des Marées Rennes,04/11/2027,328.08,recette
+ECR-0395,ORG-146,Galerie du Canal Toulouse,06/07/2027,"8 398,86 €",dépense
+ECR-0396,ORG-007,Centre des Ateliers Grenoble,2027-08-27,"3 543,75 €",dépense
+ECR-0397,ORG-217,Théâtre des Cimes Lille,07/04/2027,"6 396,38 €",recette
+ECR-0398,ORG-096,Festival du Sillon Bordeaux,09/03/2027,"6 129,93 €",recette
+ECR-0399,ORG-199,Centre du Levant Montreuil,24/03/2027,"7 253,27 €",recette
+ECR-0400,ORG-164,Compagnie du Canal Toulouse,2027-05-28,"7 554,69 €",recette
+ECR-0401,,Maison du Sillon Strasbourg,20.11.2027,"4 668,41 €",dépense
+ECR-0402,,festival du canal clermont-ferrand,24.09.2027,8079.79,recette
+ECR-0403,,Espace des Brumes Clermont-Ferrand,10/12/2027,995.66,recette
+ECR-0404,ORG-138,Collectif du Rivage Pantin,09/03/2027,3983.45,recette
+ECR-0405,,collectif du parc clermont-ferrand,22.10.2027,6220.69,dépense
+ECR-0406,ORG-037,Musée des Aubes Clermont-Ferrand,2027-11-23,"3 935,01 €",recette
+ECR-0407,,collectif du phare toulouse,06/01/2027,"7 015,27 €",dépense
+ECR-0408,ORG-051,CENTRE DES SOURCES MONTREUIL,28/12/2027,"6 368,51 €",dépense
+ECR-0409,ORG-225,Compagnie du Verger Nantes,16.04.2027,"8 290,95 €",dépense
+ECR-0410,,FESTIVAL DU SILLON BORDEAUX,27.01.2027,5092.15,recette
+ECR-0411,ORG-110,Musée du Sillon Clermont-Ferrand,22/03/2027,1351.93,dépense
+ECR-0412,ORG-054,compagnie des forges lille,03/08/2027,1616.41,recette
+ECR-0413,,Collectif des Marées Saint-Denis,08/06/2027,8097.51,dépense
+ECR-0414,ORG-049,Théâtre du Canal Marseille,12.02.2027,4212.96,recette
+ECR-0415,ORG-192,association des résonances grenoble,19.01.2027,3383.73,dépense
+ECR-0416,,Musée des Cimes Pantin,2027-09-27,4495.39,recette
+ECR-0417,ORG-133,Espace des Jardins Pantin,2027-07-22,4192.67,dépense
+ECR-0418,ORG-004,galerie du verger nantes,13.01.2027,7787.15,dépense
+ECR-0419,ORG-085,Association des Cimes Toulouse,2027-03-28,1421.04,recette
+ECR-0420,,Maison des Ateliers Rennes,19.11.2027,8669.33,dépense
+ECR-0421,ORG-148,Espace des Cimes Rennes,27.09.2027,4826.21,recette
+ECR-0422,,musée du canal grenoble,02.07.2027,8352.34,recette
+ECR-0423,ORG-089,Collectif du Phare Toulouse,2027-04-26,"8 775,17 €",recette
+ECR-0424,ORG-045,Maison des Ondes Marseille,2027-05-16,7415.83,dépense
+ECR-0425,ORG-040,Théâtre du Canal Lyon,27.09.2027,"5 624,51 €",recette
+ECR-0426,,CENTRE DES BRUMES LYON,2027-06-11,2863.29,dépense
+ECR-0427,,galerie des marées strasbourg,08.06.2027,"6 010,82 €",recette
+ECR-0428,,théâtre du phare grenoble,2027-07-21,6236.01,dépense
+ECR-0429,ORG-227,Festival du Verger Bordeaux,02/02/2027,"8 267,89 €",dépense
+ECR-0430,ORG-156,CENTRE DES ATELIERS RENNES,27/09/2027,"3 923,09 €",recette
+ECR-0431,ORG-026,COMPAGNIE DU SILLON BORDEAUX,2027-01-17,6261.42,recette
+ECR-0432,ORG-001,Musée des Ateliers Nantes,27.12.2027,6418.54,dépense
+ECR-0433,ORG-169,compagnie du levant brest,11/11/2027,6448.27,dépense
+ECR-0434,ORG-055,Théâtre du Levant Clermont-Ferrand,2027-05-16,"1 921,44 €",recette
+ECR-0435,ORG-023,Festival du Parc Arles,13/11/2027,3094.23,dépense
+ECR-0436,,Galerie des Forges Clermont-Ferrand,01/12/2027,"539,04 €",recette
+ECR-0437,ORG-056,Espace des Jardins Brest,24/08/2027,"4 597,96 €",recette
+ECR-0438,ORG-050,maison du levant saint-denis,09.06.2027,"3 361,18 €",recette
+ECR-0439,ORG-206,théâtre des aubes pantin,11.04.2027,3318.29,dépense
+ECR-0440,ORG-079,Collectif des Brumes Marseille,12/08/2027,6818.06,dépense
+ECR-0441,ORG-040,Théâtre du Canal Lyon,17/04/2027,"2 213,16 €",dépense
+ECR-0442,,Maison du Phare Pantin,2027-08-25,241.63,dépense
+ECR-0443,,Galerie des Ondes Grenoble,02.10.2027,2481.83,dépense
+ECR-0444,ORG-092,Espace des Brumes Clermont-Ferrand,2027-08-11,"5 542,83 €",recette
+ECR-0445,ORG-143,collectif des forges rennes,06.04.2027,6742.93,recette
+ECR-0446,ORG-124,FESTIVAL DU MOULIN PANTIN,27.08.2027,958.78,recette
+ECR-0447,ORG-097,COMPAGNIE DES BRUMES CLERMONT-FERRAND,08/10/2027,2948.04,dépense
+ECR-0448,ORG-104,Festival des Brumes Rennes,2027-11-09,"1 189,03 €",recette
+ECR-0449,ORG-047,Festival des Ondes Bordeaux,2027-06-17,5565.79,dépense
+ECR-0450,ORG-192,Association des Résonances Grenoble,2027-04-20,"7 406,18 €",dépense
+ECR-0451,,GALERIE DU PHARE CLERMONT-FERRAND,2027-12-11,"4 855,20 €",dépense
+ECR-0452,ORG-170,Galerie du Sillon Saint-Denis,2027-09-22,"7 585,81 €",recette
+ECR-0453,ORG-179,centre des brumes toulouse,2027-12-14,7796.65,dépense
+ECR-0454,ORG-150,Association des Aubes Bordeaux,2027-11-26,5560.5,dépense
+ECR-0455,ORG-192,ASSOCIATION DES RESONANCES GRENOBLE,25/07/2027,6413.48,recette
+ECR-0456,ORG-061,Maison des Ateliers Toulouse,2027-08-14,7641.73,recette
+ECR-0457,,Galerie des Sources Nantes,2027-08-26,8242.83,dépense
+ECR-0458,ORG-250,Collectif du Rivage Arles,21.04.2027,"3 208,29 €",dépense
+ECR-0459,ORG-139,GALERIE DU MOULIN STRASBOURG,2027-01-07,1997.76,recette
+ECR-0460,ORG-038,Festival des Forges Nantes,04/08/2027,"5 183,38 €",recette
+ECR-0461,,MUSEE DU VERGER MONTREUIL,2027-03-12,8664.01,dépense
+ECR-0462,,COMPAGNIE DES BRUMES CLERMONT-FERRAND,17/06/2027,"7 015,72 €",recette
+ECR-0463,ORG-183,maison du verger pantin,2027-05-04,8960.91,dépense
+ECR-0464,ORG-115,ASSOCIATION DU MOULIN PANTIN,2027-12-26,953.91,dépense
+ECR-0465,ORG-220,Festival des Forges Arles,2027-01-23,3178.13,recette
+ECR-0466,ORG-221,MUSEE DES SOURCES BREST,06.04.2027,5250.07,dépense
+ECR-0467,ORG-121,GALERIE DU MOULIN BREST,2027-08-22,"438,15 €",dépense
+ECR-0468,ORG-105,MUSEE DU LEVANT LILLE,2027-10-11,4494.81,dépense
+ECR-0469,ORG-226,Festival des Marées Marseille,13/01/2027,3014.36,recette
+ECR-0470,ORG-193,Festival des Sources Marseille,07/02/2027,3008.53,recette
+ECR-0471,ORG-034,THEATRE DES CIMES PANTIN,2027-12-01,"2 468,08 €",recette
+ECR-0472,ORG-123,Théâtre du Verger Bordeaux,25/08/2027,"6 819,67 €",dépense
+ECR-0473,,COLLECTIF DU RIVAGE PANTIN,01.03.2027,2379.78,dépense
+ECR-0474,,maison du canal saint-denis,2027-05-01,4715.95,dépense
+ECR-0475,ORG-242,ESPACE DES JARDINS SAINT-DENIS,2027-05-03,"8 248,45 €",dépense
+ECR-0476,,COLLECTIF DU PHARE TOULOUSE,2027-10-19,"8 484,40 €",dépense
+ECR-0477,ORG-116,Théâtre des Ondes Nantes,2027-02-08,6867.47,recette
+ECR-0478,,Galerie du Rivage Marseille,2027-07-10,2264.14,dépense
+ECR-0479,ORG-236,Maison du Moulin Clermont-Ferrand,09.11.2027,"79,89 €",recette
+ECR-0480,ORG-035,Compagnie des Sources Brest,20/08/2027,6195.78,recette
+ECR-0481,ORG-013,Musée du Phare Bordeaux,10/05/2027,"4 533,39 €",recette
+ECR-0482,,Galerie du Rivage Marseille,06.10.2027,6574.77,dépense
+ECR-0483,ORG-024,Maison du Rivage Lille,21.02.2027,8856.77,dépense
+ECR-0484,ORG-103,compagnie du verger lille,2027-04-16,"3 397,08 €",recette
+ECR-0485,,collectif des forges grenoble,2027-01-18,380.61,dépense
+ECR-0486,ORG-017,Centre des Brumes Lyon,02/08/2027,2882.92,dépense
+ECR-0487,,Collectif du Rivage Arles,2027-10-01,5026.25,dépense
+ECR-0488,ORG-115,ASSOCIATION DU MOULIN PANTIN,22.06.2027,6227.80,recette
+ECR-0489,,Musée des Forges Bordeaux,13.07.2027,"1 908,68 €",recette
+ECR-0490,ORG-008,COLLECTIF DU PARC ARLES,08.05.2027,4641.23,recette
+ECR-0491,ORG-122,GALERIE DES ATELIERS PANTIN,2027-03-10,"607,37 €",dépense
+ECR-0492,ORG-178,CENTRE DES JARDINS RENNES,2027-05-11,61.82,dépense
+ECR-0493,,GALERIE DES MAREES STRASBOURG,2027-06-28,5103.3,recette
+ECR-0494,,COLLECTIF DU SILLON STRASBOURG,04.07.2027,1853.05,recette
+ECR-0495,ORG-067,Maison des Ondes Pantin,22.04.2027,"1 506,89 €",dépense
+ECR-0496,ORG-094,Galerie des Forges Arles,2027-01-27,"3 198,41 €",dépense
+ECR-0497,ORG-089,Collectif du Phare Toulouse,22/01/2027,2439.99,recette
+ECR-0498,ORG-078,MAISON DES SOURCES ARLES,2027-09-25,5941.61,dépense
+ECR-0499,ORG-217,Théâtre des Cimes Lille,08.10.2027,"7 538,95 €",dépense
+ECR-0500,ORG-128,CENTRE DU PHARE GRENOBLE,15.01.2027,"4 400,80 €",recette
+ECR-0501,ORG-055,Théâtre du Levant Clermont-Ferrand,2027-04-26,1277.25,recette
+ECR-0502,ORG-177,COMPAGNIE DU MOULIN RENNES,15/03/2027,5033.87,recette
+ECR-0503,ORG-247,Galerie des Marées Rennes,27.04.2027,"5 255,92 €",recette
+ECR-0504,ORG-064,Maison des Ateliers Rennes,2027-02-17,7263.71,dépense
+ECR-0505,,THEATRE DES ONDES SAINT-DENIS,03.11.2027,"1 982,66 €",recette
+ECR-0506,,Maison des Ondes Pantin,20/03/2027,7090.80,recette
+ECR-0507,,Collectif des Ateliers Pantin,24.12.2027,1921.05,recette
+ECR-0508,,MAISON DES FORGES LYON,2027-09-03,1687.42,recette
+ECR-0509,ORG-160,Espace des Résonances Strasbourg,2027-08-01,2073.21,recette
+ECR-0510,ORG-239,GALERIE DES MAREES STRASBOURG,15/03/2027,5262.37,recette
+ECR-0511,,Musée des Résonances Toulouse,01.11.2027,"6 470,52 €",dépense
+ECR-0512,ORG-032,Musée du Parc Bordeaux,15.01.2027,"259,35 €",recette
+ECR-0513,ORG-162,Espace des Brumes Brest,05.08.2027,6651.32,dépense
+ECR-0514,,GALERIE DU MOULIN STRASBOURG,2027-07-22,"8 411,68 €",recette
+ECR-0515,ORG-085,Association des Cimes Toulouse,2027-08-17,3282.87,dépense
+ECR-0516,,Compagnie des Brumes Saint-Denis,14.10.2027,"4 682,93 €",dépense
+ECR-0517,ORG-134,COLLECTIF DU PHARE STRASBOURG,2027-03-13,"4 101,30 €",dépense
+ECR-0518,,Compagnie du Verger Nantes,2027-04-09,2307.90,recette
+ECR-0519,ORG-088,Festival du Moulin Montreuil,2027-01-23,8695.46,dépense
+ECR-0520,ORG-069,espace du canal rennes,25.11.2027,2263.65,recette
+ECR-0521,,Musée des Marées Bordeaux,03.02.2027,8895.66,recette
+ECR-0522,ORG-156,Centre des Ateliers Rennes,17/09/2027,3383.97,dépense
+ECR-0523,ORG-074,Galerie des Sources Montreuil,07.09.2027,"2 579,30 €",dépense
+ECR-0524,ORG-198,Festival du Rivage Nantes,2027-12-09,5820.32,dépense
+ECR-0525,,Espace des Ondes Bordeaux,07/08/2027,"8 866,59 €",recette
+ECR-0526,ORG-243,espace du territoire arles,2027-08-19,6233.49,dépense
+ECR-0527,ORG-176,Compagnie du Verger Montreuil,06.06.2027,"5 375,87 €",recette
+ECR-0528,ORG-139,Galerie du Moulin Strasbourg,2027-04-27,5846.83,recette
+ECR-0529,,THEATRE DU PONT LILLE,19.06.2027,5270.33,recette
+ECR-0530,,MAISON DU VERGER PANTIN,2027-01-05,5576.29,dépense
+ECR-0531,ORG-015,ESPACE DES BRUMES MONTREUIL,2027-08-18,8494.93,recette
+ECR-0532,ORG-232,association des forges lille,04.07.2027,"5 797,81 €",dépense
+ECR-0533,ORG-189,Musée des Jardins Lyon,09/11/2027,"6 571,76 €",recette
+ECR-0534,,Festival du Moulin Pantin,2027-08-17,2839.91,dépense
+ECR-0535,ORG-056,Espace des Jardins Brest,2027-08-25,1325.39,recette
+ECR-0536,ORG-214,ASSOCIATION DES SOURCES BREST,2027-03-02,8951.23,dépense
+ECR-0537,ORG-141,Musée du Phare Saint-Denis,15/03/2027,"4 483,83 €",recette
+ECR-0538,ORG-248,centre du phare montreuil,05/06/2027,8346.84,recette
+ECR-0539,ORG-189,Musée des Jardins Lyon,2027-10-13,"5 892,38 €",dépense
+ECR-0540,ORG-043,Musée des Marées Bordeaux,24/02/2027,"1 795,24 €",recette
+ECR-0541,ORG-111,Festival des Ateliers Montreuil,14/06/2027,7575.13,dépense
+ECR-0542,,CENTRE DU PHARE GRENOBLE,2027-02-10,628.81,recette
+ECR-0543,,Centre du Levant Montreuil,10.05.2027,5626.98,dépense
+ECR-0544,,ASSOCIATION DU MOULIN PANTIN,26/11/2027,8529.16,recette
+ECR-0545,ORG-136,Théâtre des Forges Pantin,22.11.2027,3871.07,dépense
+ECR-0546,ORG-100,galerie des jardins marseille,2027-12-17,8943.54,recette
+ECR-0547,,COLLECTIF DU PARC ARLES,28.11.2027,"4 232,95 €",recette
+ECR-0548,ORG-005,Association des Jardins Bordeaux,2027-04-12,"8 060,63 €",recette
+ECR-0549,,COMPAGNIE DES ONDES BORDEAUX,05.12.2027,5793.28,recette
+ECR-0550,ORG-099,Galerie du Rivage Montreuil,2027-12-28,6221.16,recette
+ECR-0551,ORG-114,Musée du Rivage Lille,2027-09-28,"5 053,62 €",recette
+ECR-0552,ORG-191,Association des Sources Lille,02/01/2027,"8 485,57 €",recette
+ECR-0553,ORG-151,CENTRE DES SOURCES LYON,12/08/2027,"7 718,18 €",dépense
+ECR-0554,ORG-118,espace des ondes lyon,2027-11-12,1573.86,dépense
+ECR-0555,,Association du Verger Rennes,17.02.2027,7407.51,dépense
+ECR-0556,ORG-095,CENTRE DU MOULIN TOULOUSE,04/10/2027,6871.03,dépense
+ECR-0557,ORG-091,MAISON DES SOURCES MONTREUIL,15/01/2027,"70,35 €",recette
+ECR-0558,,Festival des Ondes Bordeaux,26/01/2027,4515.49,recette
+ECR-0559,ORG-002,Association du Canal Marseille,22/05/2027,"7 963,46 €",dépense
+ECR-0560,ORG-068,MAISON DU PHARE PANTIN,10.07.2027,"6 643,98 €",dépense
+ECR-0561,,Association du Verger Rennes,11/10/2027,7978.30,dépense
+ECR-0562,ORG-080,Maison du Canal Brest,17/10/2027,2276.11,recette
+ECR-0563,ORG-040,THEATRE DU CANAL LYON,2027-02-28,"1 582,70 €",recette
+ECR-0564,,Galerie du Phare Brest,17/04/2027,5150.7,dépense
+ECR-0565,ORG-127,Maison du Levant Bordeaux,2027-12-24,3692.72,dépense
+ECR-0566,ORG-045,maison des ondes marseille,09.02.2027,"6 425,42 €",recette
+ECR-0567,ORG-066,Théâtre des Ondes Clermont-Ferrand,2027-09-08,"3 662,44 €",recette
+ECR-0568,ORG-138,Collectif du Rivage Pantin,2027-07-26,"6 423,54 €",recette
+ECR-0569,ORG-151,centre des sources lyon,2027-02-01,6204.29,recette
+ECR-0570,ORG-159,Théâtre des Jardins Saint-Denis,2027-07-17,6018.68,dépense
+ECR-0571,,Centre des Jardins Bordeaux,2027-05-21,"3 386,18 €",recette
+ECR-0572,ORG-195,Compagnie des Ondes Bordeaux,04.02.2027,"3 145,29 €",recette
+ECR-0573,,Festival du Moulin Montreuil,08.01.2027,8593.61,recette
+ECR-0574,ORG-113,Musée des Cimes Grenoble,12/08/2027,"1 113,68 €",recette
+ECR-0575,ORG-200,Association du Sillon Strasbourg,10/06/2027,5428.17,recette
+ECR-0576,ORG-069,ESPACE DU CANAL RENNES,21/12/2027,"288,03 €",dépense
+ECR-0577,,Maison des Cimes Lyon,05/10/2027,4062.09,dépense
+ECR-0578,,Centre du Levant Montreuil,21/12/2027,2274.33,recette
+ECR-0579,ORG-051,centre des sources montreuil,2027-06-09,"1 317,69 €",dépense
+ECR-0580,,ASSOCIATION DU VERGER RENNES,2027-11-05,"581,70 €",dépense
+ECR-0581,ORG-109,MAISON DES CIMES LYON,01.10.2027,5055.38,recette
+ECR-0582,,ESPACE DES JARDINS STRASBOURG,2027-04-21,140.8,recette
+ECR-0583,ORG-110,Musée du Sillon Clermont-Ferrand,2027-09-28,"3 334,08 €",dépense
+ECR-0584,,Musée du Rivage Rennes,2027-02-17,"3 938,95 €",recette
+ECR-0585,ORG-044,MAISON DES SOURCES LILLE,21.10.2027,6118.15,dépense
+ECR-0586,ORG-146,Galerie du Canal Toulouse,2027-09-03,5871.22,recette
+ECR-0587,ORG-060,Galerie du Levant Nantes,08.06.2027,"509,92 €",dépense
+ECR-0588,ORG-250,Collectif du Rivage Arles,2027-05-25,5360.24,dépense
+ECR-0589,,collectif du territoire toulouse,2027-11-12,3354.77,dépense
+ECR-0590,ORG-130,Théâtre du Phare Marseille,2027-11-20,"1 478,65 €",dépense
+ECR-0591,,Centre des Ateliers Rennes,2027-06-14,"588,33 €",dépense
+ECR-0592,ORG-063,Collectif des Ateliers Pantin,2027-12-16,8848.18,dépense
+ECR-0593,,MUSEE DU CANAL GRENOBLE,09.02.2027,"158,64 €",dépense
+ECR-0594,ORG-153,Théâtre des Cimes Grenoble,2027-05-22,336.89,recette
+ECR-0595,ORG-104,Festival des Brumes Rennes,10/07/2027,"882,34 €",recette
+ECR-0596,ORG-222,Galerie des Résonances Toulouse,27.02.2027,4130.90,dépense
+ECR-0597,ORG-165,Festival des Brumes Grenoble,28.05.2027,"7 627,75 €",recette
+ECR-0598,ORG-202,Galerie des Ateliers Grenoble,28.08.2027,1086.84,recette
+ECR-0599,ORG-214,association des sources brest,2027-10-21,2300.13,recette
+ECR-0600,,Théâtre des Forges Pantin,2027-06-19,7593.43,dépense
