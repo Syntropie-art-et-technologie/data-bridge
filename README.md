@@ -71,7 +71,7 @@ Le démonstrateur synchronise cinq sources contrôlées ; les connecteurs propri
 
 ### Applications commerciales
 
-C'est le socle de l'offre **Syntropie Data** : billetterie → fréquentation consolidée, CRM → registre relationnel, formulaires → tableau de bord, archives → moteur de recherche. L'indicateur suivi est le temps consacré aux rapprochements manuels. Les budgets de la spécification d'origine sont des estimations à vérifier : syntropie.art@gmail.com.
+C'est le socle de l'offre **Syntropie Data** : billetterie → fréquentation consolidée, CRM → registre relationnel, formulaires → tableau de bord, archives → moteur de recherche. L'indicateur suivi est le temps consacré aux rapprochements manuels. Pour un périmètre et un budget adaptés à votre système : syntropie.art@gmail.com.
 
 ---
 
